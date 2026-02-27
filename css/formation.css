@@ -1,0 +1,598 @@
+/* =========================
+   THEME FORMATION — IFOAD
+========================= */
+
+:root {
+    --blue-main: #1e5fa8;
+    --blue-dark: #153e73;
+    --blue-soft: #eaf2fb;
+    --gold: #f4b400;
+}
+
+/* ===== BASE ===== */
+
+body {
+    background: #f6f8fc;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* ===== HEADER LOGOS ===== */
+
+.logo-bar {
+    background: #ffffff;
+    border-bottom: 3px solid var(--blue-main);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo-bar h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--blue-main);
+}
+
+.logo-bar img {
+    height: 52px;
+}
+
+.truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ===== NAVBAR ===== */
+
+:root {
+    --u-gold: #f4c430;
+    --nav-blue: #0f2f4d;
+    --nav-blue-light: #184a74;
+}
+
+:root {
+    --u-gold: #f4c430;
+    --nav-blue: #0f2f4d;
+    --nav-blue-light: #184a74;
+}
+
+/* =====================
+   NAVBAR — STYLE D’ORIGINE CONSERVÉ
+===================== */
+
+.navbar {
+    background: #0f2f4d !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+
+/* menus sur une seule ligne + rapprochés */
+.navbar-nav {
+    flex-wrap: nowrap !important;
+    gap: .15rem;
+}
+
+/* liens compacts mais style conservé */
+.navbar .nav-link {
+    color: #e7eef7 !important;
+    font-weight: 500;
+    position: relative;
+    padding: .35rem .55rem !important;
+    font-size: 0.92rem;
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+/* dropdown toggle compact */
+.navbar .dropdown-toggle {
+    padding-right: .8rem !important;
+}
+
+/* logo réduit */
+.navbar-brand {
+    font-size: 1rem;
+    margin-right: .5rem;
+}
+
+/* collapse sans débordement */
+.navbar-collapse {
+    overflow: visible;
+}
+
+.dropdown-menu {
+    z-index: 2000;
+}
+
+
+/* =====================
+   SOULIGNEMENT — IDENTIQUE
+===================== */
+
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: var(--u-gold);
+    transition: 0.25s;
+}
+
+.navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+.navbar .nav-link:hover {
+    color: var(--u-gold) !important;
+}
+
+/* actif */
+.navbar .nav-link.active::after {
+    width: 100%;
+}
+
+.navbar .nav-link.active {
+    color: var(--u-gold) !important;
+}
+
+/* =====================
+   DROPDOWN — adapté sans changer style
+===================== */
+
+.dropdown-menu {
+    background: #ffffff;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    padding: .5rem;
+}
+
+.dropdown-item {
+    color: #0f2f4d !important;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: .55rem .9rem;
+}
+
+.dropdown-item:hover {
+    background: var(--nav-blue);
+    color: #ffffff !important;
+    transform: translateX(4px);
+}
+
+.dropdown-item.active {
+    background: var(--nav-blue);
+    color: #ffffff !important;
+}
+
+/* ===== TITRES ===== */
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--blue-main);
+    font-weight: 700;
+}
+
+/* ===== PAGE HEADER ===== */
+
+.page-header {
+    background: white;
+    padding: 24px;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== CARDS ===== */
+
+.card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.14);
+}
+
+/* ===== UE BLOCK ===== */
+
+.ue-block {
+    background: var(--blue-soft);
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 14px;
+}
+
+.ue-block h4 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.ue-meta {
+    font-size: 13px;
+    color: #555;
+}
+
+/* ===== TABLES ===== */
+
+.table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: var(--blue-soft);
+}
+
+/* ===== BUTTONS ===== */
+
+.btn {
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: var(--blue-main);
+    border-color: var(--blue-main);
+}
+
+.btn-primary:hover {
+    background: var(--blue-dark);
+    border-color: var(--blue-dark);
+}
+
+/* ===== ONGLETS (L1/L2/L3 — M1/M2) ===== */
+
+.btn-group .btn-outline-primary {
+    border-radius: 30px;
+    padding: 8px 18px;
+}
+
+.btn-group .btn-outline-primary.active {
+    background: var(--blue-main);
+    border-color: var(--blue-main);
+    color: white;
+}
+
+/* ===== FICHES METIERS ===== */
+
+.fiche {
+    transition: 0.25s;
+}
+
+/* ===== NAV METIERS STICKY ===== */
+
+.sticky-metiers {
+    position: sticky;
+    top: 0;
+    background: #f6f8fc;
+    padding: 10px 0;
+    z-index: 20;
+}
+
+/* ===== RESOURCES LIST ===== */
+
+.resources-list li {
+    margin-bottom: 6px;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background: linear-gradient(180deg, #0f2742, #153e73);
+    color: #eaf2fb;
+    margin-top: 60px;
+}
+
+footer h5 {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffd66b;
+}
+
+footer hr {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+footer i {
+    font-size: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width:768px) {
+
+    .logo-bar h4 {
+        font-size: 14px;
+    }
+
+    .logo-bar img {
+        height: 40px;
+    }
+
+    .btn-group {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+}
+
+/* =========================
+   PREMIUM VISUAL KIT
+========================= */
+
+/* ===== TITRE AVEC BARRE PREMIUM ===== */
+
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 6px;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--gold), var(--blue-main));
+    border-radius: 3px;
+}
+
+/* ===== BADGES ===== */
+
+.badge-premium {
+    background: var(--blue-soft);
+    color: var(--blue-main);
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-right: 6px;
+}
+
+.badge-level {
+    background: var(--blue-main);
+    color: white;
+}
+
+.badge-ects {
+    background: var(--gold);
+    color: #222;
+}
+
+/* ===== CARD PREMIUM ===== */
+
+.card-premium {
+    position: relative;
+    overflow: hidden;
+}
+
+.card-premium::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent, rgba(30, 95, 168, .08), transparent);
+    opacity: 0;
+    transition: .5s;
+}
+
+.card-premium:hover::before {
+    opacity: 1;
+}
+
+/* ===== ICON HEADER ===== */
+
+.icon-header {
+    font-size: 26px;
+    color: var(--gold);
+    margin-right: 8px;
+}
+
+/* ===== TAGS COMPETENCES ===== */
+
+.skill-tag {
+    display: inline-block;
+    background: #eef4fb;
+    padding: 6px 10px;
+    border-radius: 14px;
+    font-size: 12px;
+    margin: 3px;
+    font-weight: 600;
+}
+
+/* ===== TIMELINE ===== */
+
+.timeline {
+    border-left: 4px solid var(--blue-main);
+    padding-left: 18px;
+}
+
+.timeline-step {
+    margin-bottom: 18px;
+    position: relative;
+}
+
+.timeline-step::before {
+    content: "";
+    width: 14px;
+    height: 14px;
+    background: var(--gold);
+    border-radius: 50%;
+    position: absolute;
+    left: -25px;
+    top: 6px;
+}
+
+/* ===== SCROLL REVEAL ===== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: .8s;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* ===== HOVER LIFT ===== */
+
+.lift {
+    transition: .25s;
+}
+
+.lift:hover {
+    transform: translateY(-6px);
+}
+
+
+/* ===== METIER ICON BADGE ===== */
+
+.metier-icon {
+    font-size: 22px;
+    margin-right: 8px;
+    color: var(--blue-main);
+}
+
+.specialization-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 4px solid transparent;
+    height: 100%;
+}
+
+.specialization-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.security-card {
+    border-top-color: #dc3545;
+}
+
+.data-card {
+    border-top-color: #0d6efd;
+}
+
+.cloud-card {
+    border-top-color: #20c997;
+}
+
+.research-card {
+    border-top-color: #6f42c1;
+}
+
+.pricing-card {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border: 2px solid #dee2e6;
+}
+
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+}
+
+.bg-purple {
+    background-color: #6f42c1 !important;
+}
+
+.text-purple {
+    color: #6f42c1 !important;
+}
+
+.job-category {
+    scroll-margin-top: 80px;
+}
+
+.job-card {
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+    height: 100%;
+}
+
+.job-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dev-card {
+    border-left-color: #0d6efd;
+}
+
+.db-card {
+    border-left-color: #20c997;
+}
+
+.infra-card {
+    border-left-color: #fd7e14;
+}
+
+.data-card {
+    border-left-color: #6f42c1;
+}
+
+.devops-card {
+    border-left-color: #198754;
+}
+
+.sec-card {
+    border-left-color: #dc3545;
+}
+
+.qa-card {
+    border-left-color: #ffc107;
+}
+
+.support-card {
+    border-left-color: #6c757d;
+}
+
+.mgmt-card {
+    border-left-color: #6610f2;
+}
+
+.freelance-card {
+    border-left-color: #0dcaf0;
+}
+
+.salary-badge {
+    font-size: 0.9em;
+    padding: 4px 10px;
+}
+
+.nav-sticky {
+    position: sticky;
+    top: 70px;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 10px 0;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.stat-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.trend-up {
+    color: #198754;
+}
+
+.trend-down {
+    color: #dc3545;
+}

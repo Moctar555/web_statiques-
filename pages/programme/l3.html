@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Programme L3 — IFOAD'-UJKZ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../../css/programme.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header with full navigation -->
+    <header>
+        <div class="logo-bar d-flex justify-content-between align-items-center p-2 bg-white">
+            <div class="logo-left"><a href="../index.html"><img src="../../images/logo_ujkz.png" alt="Logo UJKZ"
+                        height="56"></a></div>
+            <h4 class="m-0 text-center flex-grow-1">Institut de Formation Ouverte à Distance — Université Joseph
+                Ki-Zerbo</h4>
+            <div class="logo-right"><a href="../index.html"><img src="../../images/logo_ifoad.png" alt="Logo IFOAD"
+                        height="56"></a></div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" role="navigation" aria-label="Navigation principale">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Basculer la navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="historiqueDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Historique</a>
+                            <ul class="dropdown-menu" aria-labelledby="historiqueDropdown">
+                                <li><a class="dropdown-item" href="../historique/ujkz.html">UJKZ</a></li>
+                                <li><a class="dropdown-item" href="../historique/ifoad.html">IFOAD</a></li>
+                                <li><a class="dropdown-item" href="../historique/sia.html">Licence SIA</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="formationsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Formations</a>
+                            <ul class="dropdown-menu" aria-labelledby="formationsDropdown">
+                                <li><a class="dropdown-item" href="../formations/licence.html">Licence</a></li>
+                                <li><a class="dropdown-item" href="../formations/master.html">Master</a></li>
+                                <li><a class="dropdown-item" href="../formations/debouches.html">Débouchés</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="../partenaires.html">Partenaires</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../documentation.html">Documentation</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../etablissements.html">Établissements</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../traitement.html">Traitement</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../admission.html">Admission</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" id="programmeDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Programme</a>
+                            <ul class="dropdown-menu" aria-labelledby="programmeDropdown">
+                                <li><a class="dropdown-item" href="l1.html">Licence 1</a></li>
+                                <li><a class="dropdown-item" href="l2.html">Licence 2</a></li>
+                                <li><a class="dropdown-item active" href="l3.html">Licence 3</a></li>
+                                <li><a class="dropdown-item" href="m1.html" target="_blank">Master 1</a></li>
+                                <li><a class="dropdown-item" href="m2.html" target="_blank">Master 2</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="personnelDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Personnel</a>
+                            <ul class="dropdown-menu" aria-labelledby="personnelDropdown">
+                                <li><a class="dropdown-item" href="../personnel/enseignants.html">Enseignants</a></li>
+                                <li><a class="dropdown-item" href="../personnel/atos.html">Personnel ATOS</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="../actualites.html">Actualités</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h1 class="h4 mb-0">Licence 3</h1>
+                <p class="small text-muted mb-0">Tableaux semestriels des Unités d'Enseignement avec crédits ECTS et
+                    volumes horaires.</p>
+                <p class="small text-muted">Sélectionnez votre spécialité pour voir les semestres correspondants.</p>
+            </div>
+            <div class="d-flex gap-2 align-items-center">
+                <input id="searchUE" class="form-control form-control-sm" placeholder="Rechercher UE, code ou mot-clé"
+                    style="min-width:220px">
+            </div>
+        </div>
+
+        <!-- Boutons de sélection des spécialités -->
+        <div class="mb-4">
+            <div class="btn-group" role="group" aria-label="Sélection de spécialité">
+                <button type="button" class="btn btn-outline-primary active" id="btn-reseaux" data-specialite="reseaux">
+                    Réseaux & Systèmes
+                </button>
+                <button type="button" class="btn btn-outline-primary" id="btn-genielogiciel"
+                    data-specialite="genielogiciel">
+                    Génie Logiciel
+                </button>
+            </div>
+        </div>
+
+        <!-- ==================== SPÉCIALITÉ RÉSEAUX & SYSTÈMES ==================== -->
+        <div id="specialite-reseaux" class="specialite-content">
+            <!-- Semestre S5 Réseaux et Systèmes -->
+            <section class="card semester-card mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h3 class="h6 mb-0">Semestre S5 — Réseaux & Systèmes — Programme détaillé</h3>
+                    <div class="small-muted">Total : 30 crédits</div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered table-sm align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>UE</th>
+                                <th>Code UE</th>
+                                <th>EC</th>
+                                <th>Code EC</th>
+                                <th>Intitulé EC</th>
+                                <th>Crédits</th>
+                                <th>CM</th>
+                                <th>TD</th>
+                                <th>TP</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <!-- INF1500 -->
+                            <tr class="table-info">
+                                <td rowspan="2">UEF</td>
+                                <td rowspan="2" class="fw-bold">INF1500</td>
+                                <td colspan="8" class="fw-bold">Systèmes d'exploitation avancés — 4 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1INF1500</td>
+                                <td>Gestion de processus</td>
+                                <td>2</td>
+                                <td>16</td>
+                                <td>10</td>
+                                <td>4</td>
+                                <td>30</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2INF1500</td>
+                                <td>Programmation système</td>
+                                <td>2</td>
+                                <td>14</td>
+                                <td>8</td>
+                                <td>8</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- INF1501 -->
+                            <tr class="table-info">
+                                <td>UEF</td>
+                                <td class="fw-bold">INF1501</td>
+                                <td>1</td>
+                                <td>1INF1501</td>
+                                <td>Modélisation et simulation</td>
+                                <td>3</td>
+                                <td>30</td>
+                                <td>—</td>
+                                <td>15</td>
+                                <td>45</td>
+                            </tr>
+
+                            <!-- INF1506 -->
+                            <tr class="table-info">
+                                <td rowspan="2">UEF</td>
+                                <td rowspan="2" class="fw-bold">INF1506</td>
+                                <td colspan="8" class="fw-bold">Administration réseaux — 6 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1INF1506</td>
+                                <td>Administration de réseaux</td>
+                                <td>5</td>
+                                <td>45</td>
+                                <td>—</td>
+                                <td>30</td>
+                                <td>75</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2INF1506</td>
+                                <td>Projet d'administration de réseaux</td>
+                                <td>1</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>15</td>
+                                <td>15</td>
+                            </tr>
+
+                            <!-- INF1507 -->
+                            <tr class="table-info">
+                                <td>UEF</td>
+                                <td class="fw-bold">INF1507</td>
+                                <td>1</td>
+                                <td>1INF1507</td>
+                                <td>Administration avancée des systèmes</td>
+                                <td>5</td>
+                                <td>45</td>
+                                <td>—</td>
+                                <td>30</td>
+                                <td>75</td>
+                            </tr>
+
+                            <!-- INF1508 -->
+                            <tr class="table-info">
+                                <td rowspan="2">UEF</td>
+                                <td rowspan="2" class="fw-bold">INF1508</td>
+                                <td colspan="8" class="fw-bold">Technologies innovantes — 6 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1INF1508</td>
+                                <td>Innovations technologiques</td>
+                                <td>3</td>
+                                <td>30</td>
+                                <td>15</td>
+                                <td>—</td>
+                                <td>45</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2INF1508</td>
+                                <td>Technologies émergentes en informatique appliquée</td>
+                                <td>3</td>
+                                <td>30</td>
+                                <td>15</td>
+                                <td>—</td>
+                                <td>45</td>
+                            </tr>
+
+                            <!-- TCC1500 -->
+                            <tr class="table-secondary">
+                                <td>UET</td>
+                                <td class="fw-bold">TCC1500</td>
+                                <td>1</td>
+                                <td>1TCC1500</td>
+                                <td>Méthodologie de recherche</td>
+                                <td>2</td>
+                                <td>22</td>
+                                <td>8</td>
+                                <td>—</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- ANG1500 -->
+                            <tr class="table-secondary">
+                                <td>UET</td>
+                                <td class="fw-bold">ANG1500</td>
+                                <td>1</td>
+                                <td>1ANG1500</td>
+                                <td>Anglais</td>
+                                <td>2</td>
+                                <td>20</td>
+                                <td>10</td>
+                                <td>—</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- TCC1501 -->
+                            <tr class="table-secondary">
+                                <td>UET</td>
+                                <td class="fw-bold">TCC1501</td>
+                                <td>1</td>
+                                <td>1TCC1501</td>
+                                <td>Entrepreneuriat</td>
+                                <td>2</td>
+                                <td>20</td>
+                                <td>—</td>
+                                <td>10</td>
+                                <td>30</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Semestre S6 Réseaux et Systèmes -->
+            <section class="card semester-card mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h3 class="h6 mb-0">Semestre S6 — Réseaux & Systèmes — Programme détaillé</h3>
+                    <div class="small-muted">Total : 30 crédits</div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered table-sm align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>UE</th>
+                                <th>Code UE</th>
+                                <th>EC</th>
+                                <th>Code EC</th>
+                                <th>Intitulé EC</th>
+                                <th>Crédits</th>
+                                <th>CM</th>
+                                <th>TD</th>
+                                <th>TP</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <!-- INF1600 -->
+                            <tr class="table-info">
+                                <td rowspan="2">UEF</td>
+                                <td rowspan="2" class="fw-bold">INF1600</td>
+                                <td colspan="8" class="fw-bold">Technologies distribuées — 4 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1INF1600</td>
+                                <td>Grille informatique et cloud computing</td>
+                                <td>2</td>
+                                <td>15</td>
+                                <td>5</td>
+                                <td>10</td>
+                                <td>30</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2INF1600</td>
+                                <td>Informatique mobile et sans fil</td>
+                                <td>2</td>
+                                <td>15</td>
+                                <td>5</td>
+                                <td>10</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- INF1601 -->
+                            <tr class="table-info">
+                                <td>UEF</td>
+                                <td class="fw-bold">INF1601</td>
+                                <td>1</td>
+                                <td>1INF1601</td>
+                                <td>Intelligence artificielle</td>
+                                <td>2</td>
+                                <td>20</td>
+                                <td>—</td>
+                                <td>10</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- INF1603 -->
+                            <tr class="table-info">
+                                <td rowspan="2">UEF</td>
+                                <td rowspan="2" class="fw-bold">INF1603</td>
+                                <td colspan="8" class="fw-bold">Sécurité avancée — 6 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1INF1603</td>
+                                <td>Administration de réseau avancée</td>
+                                <td>3</td>
+                                <td>30</td>
+                                <td>—</td>
+                                <td>15</td>
+                                <td>45</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2INF1603</td>
+                                <td>Sécurité informatique avancée</td>
+                                <td>3</td>
+                                <td>30</td>
+                                <td>—</td>
+                                <td>15</td>
+                                <td>45</td>
+                            </tr>
+
+                            <!-- STG1600 -->
+                            <tr class="table-warning">
+                                <td rowspan="2">STG</td>
+                                <td rowspan="2" class="fw-bold">STG1600</td>
+                                <td colspan="8" class="fw-bold">Stage et projet — 18 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1STG1600</td>
+                                <td>Projet intégrateur</td>
+                                <td>2</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>30</td>
+                                <td>30</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2STG1600</td>
+                                <td>Stage et rédaction du mémoire et soutenance de Licence</td>
+                                <td>16</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>400</td>
+                                <td>400</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== SPÉCIALITÉ GÉNIE LOGICIEL ==================== -->
+        <div id="specialite-genielogiciel" class="specialite-content" style="display: none;">
+            <!-- Semestre S5 Génie Logiciel -->
+            <section class="card semester-card mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h3 class="h6 mb-0">Semestre S5 — Génie Logiciel — Programme détaillé</h3>
+                    <div class="small-muted">Total : 30 crédits</div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered table-sm align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>UE</th>
+                                <th>Code UE</th>
+                                <th>EC</th>
+                                <th>Code EC</th>
+                                <th>Intitulé EC</th>
+                                <th>Crédits</th>
+                                <th>CM</th>
+                                <th>TD</th>
+                                <th>TP</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <!-- INF1500 -->
+                            <tr class="table-info">
+                                <td rowspan="2">UEF</td>
+                                <td rowspan="2" class="fw-bold">INF1500</td>
+                                <td colspan="8" class="fw-bold">Systèmes d'exploitation avancés — 4 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1INF1500</td>
+                                <td>Gestion de processus</td>
+                                <td>2</td>
+                                <td>16</td>
+                                <td>10</td>
+                                <td>4</td>
+                                <td>30</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2INF1500</td>
+                                <td>Programmation système</td>
+                                <td>2</td>
+                                <td>14</td>
+                                <td>8</td>
+                                <td>8</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- INF1501 -->
+                            <tr class="table-info">
+                                <td>UEF</td>
+                                <td class="fw-bold">INF1501</td>
+                                <td>1</td>
+                                <td>1INF1501</td>
+                                <td>Modélisation et simulation</td>
+                                <td>3</td>
+                                <td>30</td>
+                                <td>—</td>
+                                <td>15</td>
+                                <td>45</td>
+                            </tr>
+
+                            <!-- INF1502 -->
+                            <tr class="table-info">
+                                <td>UEF</td>
+                                <td class="fw-bold">INF1502</td>
+                                <td>1</td>
+                                <td>1INF1502</td>
+                                <td>Bases de données avancées</td>
+                                <td>4</td>
+                                <td>20</td>
+                                <td>20</td>
+                                <td>20</td>
+                                <td>60</td>
+                            </tr>
+
+                            <!-- INF1503 -->
+                            <tr class="table-info">
+                                <td rowspan="2">UEF</td>
+                                <td rowspan="2" class="fw-bold">INF1503</td>
+                                <td colspan="8" class="fw-bold">Développement mobile — 5 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1INF1503</td>
+                                <td>Développement d'applications mobiles</td>
+                                <td>3</td>
+                                <td>30</td>
+                                <td>—</td>
+                                <td>15</td>
+                                <td>45</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2INF1503</td>
+                                <td>Projet de développement mobile</td>
+                                <td>2</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>30</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- INF1504 -->
+                            <tr class="table-info">
+                                <td>UEF</td>
+                                <td class="fw-bold">INF1504</td>
+                                <td>1</td>
+                                <td>1INF1504</td>
+                                <td>Génie logiciel</td>
+                                <td>4</td>
+                                <td>30</td>
+                                <td>15</td>
+                                <td>15</td>
+                                <td>60</td>
+                            </tr>
+
+                            <!-- INF1505 -->
+                            <tr class="table-info">
+                                <td>UEF</td>
+                                <td class="fw-bold">INF1505</td>
+                                <td>1</td>
+                                <td>1INF1505</td>
+                                <td>Analyse et conception orientée objet</td>
+                                <td>4</td>
+                                <td>30</td>
+                                <td>15</td>
+                                <td>15</td>
+                                <td>60</td>
+                            </tr>
+
+                            <!-- TCC1500 -->
+                            <tr class="table-secondary">
+                                <td>UET</td>
+                                <td class="fw-bold">TCC1500</td>
+                                <td>1</td>
+                                <td>1TCC1500</td>
+                                <td>Méthodologie de recherche</td>
+                                <td>2</td>
+                                <td>22</td>
+                                <td>8</td>
+                                <td>—</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- ANG1500 -->
+                            <tr class="table-secondary">
+                                <td>UET</td>
+                                <td class="fw-bold">ANG1500</td>
+                                <td>1</td>
+                                <td>1ANG1500</td>
+                                <td>Anglais</td>
+                                <td>2</td>
+                                <td>20</td>
+                                <td>10</td>
+                                <td>—</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- TCC1501 -->
+                            <tr class="table-secondary">
+                                <td>UET</td>
+                                <td class="fw-bold">TCC1501</td>
+                                <td>1</td>
+                                <td>1TCC1501</td>
+                                <td>Entrepreneuriat</td>
+                                <td>2</td>
+                                <td>20</td>
+                                <td>—</td>
+                                <td>10</td>
+                                <td>30</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Semestre S6 Génie Logiciel -->
+            <section class="card semester-card mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h3 class="h6 mb-0">Semestre S6 — Génie Logiciel — Programme détaillé</h3>
+                    <div class="small-muted">Total : 30 crédits</div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered table-sm align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>UE</th>
+                                <th>Code UE</th>
+                                <th>EC</th>
+                                <th>Code EC</th>
+                                <th>Intitulé EC</th>
+                                <th>Crédits</th>
+                                <th>CM</th>
+                                <th>TD</th>
+                                <th>TP</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <!-- INF1600 -->
+                            <tr class="table-info">
+                                <td rowspan="2">UEF</td>
+                                <td rowspan="2" class="fw-bold">INF1600</td>
+                                <td colspan="8" class="fw-bold">Technologies distribuées — 4 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1INF1600</td>
+                                <td>Grille informatique et cloud computing</td>
+                                <td>2</td>
+                                <td>15</td>
+                                <td>5</td>
+                                <td>10</td>
+                                <td>30</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2INF1600</td>
+                                <td>Informatique mobile et sans fil</td>
+                                <td>2</td>
+                                <td>15</td>
+                                <td>5</td>
+                                <td>10</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- INF1601 -->
+                            <tr class="table-info">
+                                <td>UEF</td>
+                                <td class="fw-bold">INF1601</td>
+                                <td>1</td>
+                                <td>1INF1601</td>
+                                <td>Intelligence artificielle</td>
+                                <td>2</td>
+                                <td>20</td>
+                                <td>—</td>
+                                <td>10</td>
+                                <td>30</td>
+                            </tr>
+
+                            <!-- INF1602 -->
+                            <tr class="table-info">
+                                <td rowspan="2">UEF</td>
+                                <td rowspan="2" class="fw-bold">INF1602</td>
+                                <td colspan="8" class="fw-bold">Qualité et gestion de projet — 6 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1INF1602</td>
+                                <td>Assurance qualité des logiciels</td>
+                                <td>3</td>
+                                <td>30</td>
+                                <td>—</td>
+                                <td>15</td>
+                                <td>45</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2INF1602</td>
+                                <td>Gestion de projet informatique</td>
+                                <td>3</td>
+                                <td>30</td>
+                                <td>—</td>
+                                <td>15</td>
+                                <td>45</td>
+                            </tr>
+
+                            <!-- STG1600 -->
+                            <tr class="table-warning">
+                                <td rowspan="2">STG</td>
+                                <td rowspan="2" class="fw-bold">STG1600</td>
+                                <td colspan="8" class="fw-bold">Stage et projet — 18 crédits</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>1STG1600</td>
+                                <td>Projet intégrateur</td>
+                                <td>2</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>30</td>
+                                <td>30</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>2</td>
+                                <td>2STG1600</td>
+                                <td>Stage et rédaction du mémoire et soutenance de Licence</td>
+                                <td>16</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>400</td>
+                                <td>400</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer amélioré -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="row">
+                <!-- Colonne 1 : Institution -->
+                <div class="col-lg-4 col-md-6 footer-column">
+                    <div class="footer-logo">
+                        <div class="footer-logo-container">
+                            <img src="../../images/logo_ujkz.png" alt="Logo UJKZ" class="footer-logo-img">
+                            <img src="../../images/logo_ifoad.png" alt="Logo IFOAD" class="footer-logo-img">
+                        </div>
+                        <h5>IFOAD' - Université Joseph Ki-Zerbo</h5>
+                        <p>Institut de Formation Ouverte à Distance<br>Excellence en enseignement à distance depuis 2010
+                        </p>
+                    </div>
+
+                    <div class="social-links">
+                        <span>Suivez-nous :</span>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne 2 : Liens rapides -->
+                <div class="col-lg-2 col-md-6 footer-column">
+                    <h6>Navigation</h6>
+                    <ul class="footer-links">
+                        <li><a href="../index.html"><i class="bi bi-house-door"></i>Accueil</a></li>
+                        <li><a href="../formations/licence.html"><i class="bi bi-book"></i>Formations</a></li>
+                        <li><a href="../admission.html"><i class="bi bi-pencil-square"></i>Admission</a></li>
+                        <li><a href="l1.html"><i class="bi bi-calendar3"></i>Programmes</a></li>
+                        <li><a href="../actualites.html"><i class="bi bi-newspaper"></i>Actualités</a></li>
+                        <li><a href="../contact.html"><i class="bi bi-envelope"></i>Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3 : Services -->
+                <div class="col-lg-2 col-md-6 footer-column">
+                    <h6>Services</h6>
+                    <ul class="footer-links">
+                        <li><a href="../documentation.html"><i class="bi bi-files"></i>Documentation</a></li>
+                        <li><a href="../traitement.html"><i class="bi bi-gear"></i>Traitement</a></li>
+                        <li><a href="../etablissements.html"><i class="bi bi-building"></i>Établissements</a></li>
+                        <li><a href="../partenaires.html"><i class="bi bi-handshake"></i>Partenaires</a></li>
+                        <li><a href="../personnel/enseignants.html"><i class="bi bi-people"></i>Personnel</a></li>
+                        <li><a href="../historique/ifoad.html"><i class="bi bi-clock-history"></i>Historique</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 4 : Contact -->
+                <div class="col-lg-4 col-md-6 footer-column">
+                    <h6>Contact & Infos</h6>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="bi bi-geo-alt"></i>
+                            <div class="contact-details">
+                                <span>Adresse</span>
+                                <span>Université Joseph Ki-Zerbo<br>03 BP 7021 Ouagadougou 03<br>Burkina Faso</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="bi bi-telephone"></i>
+                            <div class="contact-details">
+                                <span>Téléphone</span>
+                                <span>+226 25 00 00 00</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="bi bi-envelope"></i>
+                            <div class="contact-details">
+                                <span>Email</span>
+                                <a href="mailto:contact@ifoad-ujkz.bf">contact@ifoad-ujkz.bf</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="bi bi-clock"></i>
+                            <div class="contact-details">
+                                <span>Date actuelle</span>
+                                <span id="current-date"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="newsletter">
+                        <h6>Newsletter</h6>
+                        <p>Inscrivez-vous pour recevoir les dernières actualités</p>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Votre email"
+                                aria-label="Email newsletter">
+                            <button class="btn btn-primary" type="button">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ligne de séparation -->
+        <hr class="footer-divider">
+
+        <!-- Copyright et liens légaux -->
+        <div class="container footer-bottom">
+            <div class="copyright">
+                © <span id="current-year"></span> IFOAD' - Université Joseph Ki-Zerbo. Tous droits réservés.
+            </div>
+            <ul class="legal-links">
+                <li><a href="#">Mentions légales</a></li>
+                <li class="separator">•</li>
+                <li><a href="#">Politique de confidentialité</a></li>
+                <li class="separator">•</li>
+                <li><a href="#">Plan du site</a></li>
+                <li class="separator">•</li>
+                <li><a href="#">Accessibilité</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/programme.js"></script>
+</body>
+
+</html>

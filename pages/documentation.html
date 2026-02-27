@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Documentation pédagogique — IFOAD‑UJKZ SIA</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link href="../css/documentation.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo-bar">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center">
+                    <a href="index.html">
+                        <img src="../images/logo_ujkz.png" alt="UJKZ" height="45">
+                    </a>
+                    <div class="text-center">
+                        <h5 class="mb-1 text-primary fw-bold">IFOAD — UJKZ</h5>
+                        <p class="mb-0 small text-muted">Sciences Informatiques Appliquées</p>
+                    </div>
+                    <a href="index.html">
+                        <img src="../images/logo_ifoad.png" alt="IFOAD" height="45">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation avec vos styles CORRIGÉS - Parfaitement positionnée -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" role="navigation" aria-label="Navigation principale">
+            <div class="container-fluid">
+                <!-- Logo/Brand pour mobile -->
+                <a class="navbar-brand d-lg-none" href="index.html">
+                    <i class="bi bi-journal-text me-2"></i>Doc SIA
+                </a>
+
+                <!-- Bouton toggler pour mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Basculer la navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu principal -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <!-- Accueil -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="bi bi-house me-1 d-lg-none"></i>
+                                <span>Accueil</span>
+                            </a>
+                        </li>
+
+                        <!-- Historique - Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="historiqueDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-clock-history me-1 d-lg-none"></i>
+                                <span>Historique</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="historiqueDropdown">
+                                <li><a class="dropdown-item" href="historique/ujkz.html">UJKZ</a></li>
+                                <li><a class="dropdown-item" href="historique/ifoad.html">IFOAD</a></li>
+                                <li><a class="dropdown-item" href="historique/sia.html">Licence SIA</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Formations - Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="formationsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-book me-1 d-lg-none"></i>
+                                <span>Formations</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="formationsDropdown">
+                                <li><a class="dropdown-item" href="formations/licence.html">Licence</a></li>
+                                <li><a class="dropdown-item" href="formations/master.html">Master</a></li>
+                                <li><a class="dropdown-item" href="formations/debouches.html">Débouchés</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Partenaires -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="partenaires.html">
+                                <i class="bi bi-handshake me-1 d-lg-none"></i>
+                                <span>Partenaires</span>
+                            </a>
+                        </li>
+
+                        <!-- Documentation - ACTIVE -->
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="documentation.html">
+                                <i class="bi bi-journal-text me-1 d-lg-none"></i>
+                                <span>Documentation</span>
+                            </a>
+                        </li>
+
+                        <!-- Établissements -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="etablissements.html">
+                                <i class="bi bi-building me-1 d-lg-none"></i>
+                                <span>Établissements</span>
+                            </a>
+                        </li>
+
+                        <!-- Traitement -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="traitement.html">
+                                <i class="bi bi-gear me-1 d-lg-none"></i>
+                                <span>Traitement</span>
+                            </a>
+                        </li>
+
+                        <!-- Admission -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="admission.html">
+                                <i class="bi bi-door-open me-1 d-lg-none"></i>
+                                <span>Admission</span>
+                            </a>
+                        </li>
+
+                        <!-- Programme - Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="programmeDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-calendar-week me-1 d-lg-none"></i>
+                                <span>Programme</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="programmeDropdown">
+                                <li>
+                                    <h6 class="dropdown-header">Licence</h6>
+                                </li>
+                                <li><a class="dropdown-item" href="programme/l1.html">Licence 1</a></li>
+                                <li><a class="dropdown-item" href="programme/l2.html">Licence 2</a></li>
+                                <li><a class="dropdown-item" href="programme/l3.html">Licence 3</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li>
+                                    <h6 class="dropdown-header">Master</h6>
+                                </li>
+                                <li><a class="dropdown-item" href="programme/m1.html">Master 1</a></li>
+                                <li><a class="dropdown-item" href="programme/m2.html">Master 2</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Personnel - Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="personnelDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-people me-1 d-lg-none"></i>
+                                <span>Personnel</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="personnelDropdown">
+                                <li><a class="dropdown-item" href="personnel/enseignants.html">Enseignants</a></li>
+                                <li><a class="dropdown-item" href="personnel/atos.html">Personnel ATOS</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Actualités -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="actualites.html">
+                                <i class="bi bi-newspaper me-1 d-lg-none"></i>
+                                <span>Actualités</span>
+                            </a>
+                        </li>
+
+                        <!-- Contact -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">
+                                <i class="bi bi-envelope me-1 d-lg-none"></i>
+                                <span>Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- Espace étudiant (optionnel) -->
+                    <div class="d-flex align-items-center ms-lg-3 mt-2 mt-lg-0">
+                        <a href="../login.html" class="btn btn-outline-light btn-sm rounded-pill px-3">
+                            <i class="bi bi-box-arrow-in-right me-1"></i>
+                            <span class="d-none d-lg-inline">Espace étudiant</span>
+                            <span class="d-lg-none">Connexion</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container my-4">
+        <div class="page-header mb-4">
+            <h1 class="h2 fw-bold text-primary">
+                <i class="bi bi-journal-richtext me-2"></i>Bibliothèque pédagogique SIA
+            </h1>
+            <p class="lead">Ressources académiques par niveau et semestre</p>
+
+            <div class="d-flex flex-wrap gap-2 mt-3">
+                <span class="badge bg-primary">
+                    <i class="bi bi-download me-1"></i>Téléchargement direct
+                </span>
+                <span class="badge bg-success">
+                    <i class="bi bi-person-video3 me-1"></i>7 Enseignants
+                </span>
+                <span class="badge bg-info">
+                    <i class="bi bi-layers me-1"></i>5 Niveaux
+                </span>
+            </div>
+        </div>
+
+        <!-- Filtres -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <div class="row g-2">
+                    <div class="col-md-5">
+                        <input type="text" id="searchInput" class="form-control"
+                            placeholder="Rechercher un document, un module, un enseignant...">
+                    </div>
+                    <div class="col-md-3">
+                        <select id="levelFilter" class="form-select">
+                            <option value="">Tous niveaux</option>
+                            <option value="L1">Licence 1</option>
+                            <option value="L2">Licence 2</option>
+                            <option value="L3">Licence 3</option>
+                            <option value="M1">Master 1</option>
+                            <option value="M2">Master 2</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <select id="teacherFilter" class="form-select">
+                            <option value="">Tous enseignants</option>
+                            <option value="Pr Françoise OUEDRAOGO">Pr Françoise OUEDRAOGO</option>
+                            <option value="Dr Urbain TRAORE">Dr Urbain TRAORE</option>
+                            <option value="Mr Florent SOMDA">Mr Florent SOMDA</option>
+                            <option value="Dr Gouagnon KOUALA">Dr Gouagnon KOUALA</option>
+                            <option value="Dr Athur SAWADOGO">Dr Athur SAWADOGO</option>
+                            <option value="Dr KONANE">Dr KONANE</option>
+                            <option value="Dr Innoussa MALGOUBRI">Dr Innoussa MALGOUBRI</option>
+                        </select>
+                    </div>
+                    <div class="col-md-1 text-end">
+                        <span id="docCount" class="badge bg-primary fs-6">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Documents Container -->
+        <div id="documentsContainer">
+            <!-- Généré par JavaScript -->
+        </div>
+
+        <!-- No Results -->
+        <div id="noResults" class="text-center py-5 d-none">
+            <i class="bi bi-search display-4 text-muted mb-3"></i>
+            <h3 class="h4">Aucun document trouvé</h3>
+            <button onclick="resetFilters()" class="btn btn-outline-primary mt-3">
+                <i class="bi bi-arrow-counterclockwise me-1"></i>Réinitialiser
+            </button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <!-- Footer amélioré avec date dynamique -->
+    <footer class="footer-campus bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Colonne 1 : À propos -->
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-brand mb-3">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="footer-logo me-3">
+                                <img src="../images/logo_ifoad.png" alt="IFOAD" height="40">
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-0 text-white">IFOAD-UJKZ</h5>
+                                <p class="small text-white-50 mb-0">Sciences Informatiques Appliquées</p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-white-50 small">
+                        L'Institut de Formation Ouverte à Distance de l'Université Joseph Ki-Zerbo
+                        offre une formation d'excellence en Sciences Informatiques Appliquées
+                        avec des ressources pédagogiques accessibles à tous.
+                    </p>
+                    <div class="footer-social mt-3">
+                        <h6 class="text-white mb-2">Suivez-nous :</h6>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="footer-social-link">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="#" class="footer-social-link">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+                            <a href="#" class="footer-social-link">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <a href="#" class="footer-social-link">
+                                <i class="bi bi-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne 2 : Liens rapides -->
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h6 class="text-white fw-bold mb-3 text-uppercase small">Navigation</h6>
+                    <ul class="footer-links list-unstyled">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50 text-decoration-none hover-text-white">
+                                <i class="bi bi-chevron-right me-1 small"></i>Accueil
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="formations/licence.html"
+                                class="text-white-50 text-decoration-none hover-text-white">
+                                <i class="bi bi-chevron-right me-1 small"></i>Licence SIA
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="formations/master.html"
+                                class="text-white-50 text-decoration-none hover-text-white">
+                                <i class="bi bi-chevron-right me-1 small"></i>Master SIA
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="documentation.html" class="text-white-50 text-decoration-none hover-text-white">
+                                <i class="bi bi-chevron-right me-1 small"></i>Documentation
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="admission.html" class="text-white-50 text-decoration-none hover-text-white">
+                                <i class="bi bi-chevron-right me-1 small"></i>Admission
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3 : Ressources -->
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h6 class="text-white fw-bold mb-3 text-uppercase small">Ressources</h6>
+                    <ul class="footer-links list-unstyled">
+                        <li class="mb-2">
+                            <a href="programme/l1.html" class="text-white-50 text-decoration-none hover-text-white">
+                                <i class="bi bi-journal me-1 small"></i>Licence 1
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="programme/l2.html" class="text-white-50 text-decoration-none hover-text-white">
+                                <i class="bi bi-journal me-1 small"></i>Licence 2
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="programme/l3.html" class="text-white-50 text-decoration-none hover-text-white">
+                                <i class="bi bi-journal me-1 small"></i>Licence 3
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="programme/m1.html" class="text-white-50 text-decoration-none hover-text-white">
+                                <i class="bi bi-journal-check me-1 small"></i>Master 1
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="programme/m2.html" class="text-white-50 text-decoration-none hover-text-white">
+                                <i class="bi bi-journal-check me-1 small"></i>Master 2
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 4 : Contact -->
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h6 class="text-white fw-bold mb-3 text-uppercase small">Contact</h6>
+                    <ul class="footer-contact list-unstyled">
+                        <li class="mb-3">
+                            <div class="d-flex">
+                                <i class="bi bi-geo-alt text-primary me-3 mt-1"></i>
+                                <div>
+                                    <p class="mb-0 text-white-50 small">
+                                        Université Joseph Ki-Zerbo<br>
+                                        03 BP 7021 Ouagadougou 03<br>
+                                        Burkina Faso
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="mb-3">
+                            <div class="d-flex">
+                                <i class="bi bi-envelope text-primary me-3 mt-1"></i>
+                                <div>
+                                    <a href="mailto:contact@ifoad-ujkz.bf"
+                                        class="text-white-50 text-decoration-none hover-text-white small">
+                                        contact@ifoad-ujkz.bf
+                                    </a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="mb-3">
+                            <div class="d-flex">
+                                <i class="bi bi-telephone text-primary me-3 mt-1"></i>
+                                <div>
+                                    <a href="tel:+22625306000"
+                                        class="text-white-50 text-decoration-none hover-text-white small">
+                                        +226 25 30 60 00
+                                    </a>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="d-flex">
+                                <i class="bi bi-clock text-primary me-3 mt-1"></i>
+                                <div>
+                                    <p class="mb-0 text-white-50 small">
+                                        Lundi - Vendredi<br>
+                                        8h00 - 17h00
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Ligne de séparation -->
+            <div class="footer-divider my-4">
+                <hr class="bg-white-20">
+            </div>
+
+            <!-- Copyright et mentions avec date dynamique -->
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-1 small text-white-50">
+                        © <span id="currentYear"></span> IFOAD-UJKZ • Parcours Sciences Informatiques Appliquées
+                    </p>
+                    <p class="mb-0 small text-white-30">
+                        <i class="bi bi-calendar3 me-1"></i>
+                        Dernière mise à jour : <span id="lastUpdate"></span>
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item me-3">
+                            <a href="#" class="text-white-50 text-decoration-none hover-text-white small">
+                                <i class="bi bi-shield me-1"></i>Mentions légales
+                            </a>
+                        </li>
+                        <li class="list-inline-item me-3">
+                            <a href="#" class="text-white-50 text-decoration-none hover-text-white small">
+                                <i class="bi bi-lock me-1"></i>Confidentialité
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="#" class="text-white-50 text-decoration-none hover-text-white small">
+                                <i class="bi bi-universal-access me-1"></i>Accessibilité
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Badge année académique -->
+            <div class="row mt-3">
+                <div class="col-12 text-center">
+                    <span class="badge bg-primary bg-opacity-25 text-white px-3 py-2 rounded-pill">
+                        <i class="bi bi-mortarboard me-2"></i>
+                        Année académique <span id="academicYear"></span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/documentation.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,25 @@
+[
+    {
+        "title": "Syllabus Licence 1 — SIA",
+        "file": "documentation/files/syllabus_L1.pdf",
+        "size": 1.2,
+        "date": "2025-09-10",
+        "tags": [
+            "syllabus",
+            "licence",
+            "l1"
+        ],
+        "type": "pdf"
+    },
+    {
+        "title": "Grille UE Licence",
+        "file": "documentation/files/grille_ue_licence.xlsx",
+        "size": 0.3,
+        "date": "2025-01-20",
+        "tags": [
+            "grille",
+            "ue"
+        ],
+        "type": "xlsx"
+    }
+]

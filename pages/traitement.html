@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Traitement — Outils mathématiques — IFOAD-UJKZ</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Page CSS -->
+    <link href="../css/traitement.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo-bar d-flex justify-content-between align-items-center p-2 bg-white">
+            <div class="logo-left">
+                <a href="index.html"><img src="../images/logo_ujkz.png" alt="Logo Université Joseph Ki-Zerbo"
+                        height="56"></a>
+            </div>
+
+            <h4 class="m-0 text-center flex-grow-1">Institut de Formation Ouverte à Distance — Université Joseph
+                Ki-Zerbo</h4>
+
+            <div class="logo-right">
+                <a href="index.html"><img src="../images/logo_ifoad.png" alt="Logo IFOAD" height="56"></a>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" role="navigation" aria-label="Navigation principale">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Basculer la navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="historiqueDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Historique</a>
+                            <ul class="dropdown-menu" aria-labelledby="historiqueDropdown">
+                                <li><a class="dropdown-item" href="historique/ujkz.html">UJKZ</a></li>
+                                <li><a class="dropdown-item" href="historique/ifoad.html">IFOAD</a></li>
+                                <li><a class="dropdown-item" href="historique/sia.html">Licence SIA</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="formationsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Formations</a>
+                            <ul class="dropdown-menu" aria-labelledby="formationsDropdown">
+                                <li><a class="dropdown-item" href="formations/licence.html">Licence</a></li>
+                                <li><a class="dropdown-item" href="formations/master.html">Master</a></li>
+                                <li><a class="dropdown-item" href="formations/debouches.html">Débouchés</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="partenaires.html">Partenaires</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="documentation.html">Documentation</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="etablissements.html">Établissements</a>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link active" href="traitement.html">Traitement</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="admission.html">Admission</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="programmeDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Programme</a>
+                            <ul class="dropdown-menu" aria-labelledby="programmeDropdown">
+                                <li><a class="dropdown-item" href="programme/l1.html">Licence 1</a></li>
+                                <li><a class="dropdown-item" href="programme/l2.html">Licence 2</a></li>
+                                <li><a class="dropdown-item" href="programme/l3.html">Licence 3</a></li>
+                                <li><a class="dropdown-item" href="programme/master.html">Master</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="personnelDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Personnel</a>
+                            <ul class="dropdown-menu" aria-labelledby="personnelDropdown">
+                                <li><a class="dropdown-item" href="personnel/enseignants.html">Enseignants</a></li>
+                                <li><a class="dropdown-item" href="personnel/atos.html">Personnel ATOS</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="actualites.html">Actualités</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mb-5">
+        <section class="card p-3 mb-4" aria-labelledby="processingIntroTitle">
+            <h2 id="processingIntroTitle" class="h6">Introduction du traitement</h2>
+            <p class="mb-0">
+                Le calcul est effectué côté client en JavaScript. Avant l'exécution, les paramètres sont validés.
+                Le résultat s'affiche immédiatement et chaque opération est enregistrée dans l'historique local
+                (localStorage). Vous pouvez exporter l'historique au format CSV, réinitialiser les champs ou vider
+                l'historique.
+            </p>
+        </section>
+
+        <section class="card p-3 mb-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <label for="functionSelect" class="form-label">Sélection de la fonction</label>
+                    <select id="functionSelect" class="form-select" aria-label="Choisir une fonction">
+                        <option value="binary">Conversion en binaire</option>
+                        <option value="factorial">Factorielle</option>
+                        <option value="log">Logarithme avec base</option>
+                        <option value="power">Puissance</option>
+                        <option value="sqrt">Racine carrée</option>
+                        <option value="max">Maximum liste</option>
+                        <option value="min">Minimum liste</option>
+                        <option value="mean">Moyenne liste</option>
+                        <option value="exp">Exponentielle e^x</option>
+                    </select>
+                </div>
+
+                <div class="col-md-6 text-md-end mt-3 mt-md-0">
+                    <button id="clearBtn" class="btn btn-outline-secondary me-2" type="button"
+                        aria-label="Réinitialiser">
+                        <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Réinitialiser
+                    </button>
+                    <button id="exportHistory" class="btn btn-outline-primary me-2" type="button"
+                        aria-label="Exporter CSV">
+                        <i class="bi bi-download" aria-hidden="true"></i> Export CSV
+                    </button>
+                    <button id="clearHistory" class="btn btn-danger" type="button" aria-label="Vider historique">
+                        <i class="bi bi-trash" aria-hidden="true"></i> Vider historique
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="inputCard" class="card p-3 mb-4" aria-labelledby="paramsTitle">
+            <h2 id="paramsTitle" class="h6">Paramètres</h2>
+            <form id="funcForm" class="row g-2" novalidate>
+                <div id="inputsContainer" class="col-12" aria-live="polite"></div>
+                <div class="col-12 text-end">
+                    <button type="submit" class="btn btn-primary">Calculer</button>
+                </div>
+            </form>
+            <div id="errorMsg" class="mt-2 text-danger" role="alert" aria-live="polite"></div>
+        </section>
+
+        <section class="card p-3 mb-4" aria-labelledby="resultTitle">
+            <h2 id="resultTitle" class="h6">Résultat</h2>
+            <div id="resultBox" class="p-3 bg-light border rounded" aria-live="polite">
+                Aucun calcul pour l'instant.
+            </div>
+        </section>
+
+        <section class="card p-3" aria-labelledby="historyTitle">
+            <h2 id="historyTitle" class="h6">Historique des calculs</h2>
+            <div id="historyList" class="list-group mb-3" aria-live="polite"></div>
+            <div class="small text-muted">
+                Historique stocké localement dans localStorage. Il persiste entre sessions sur ce navigateur.
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER — Page Traitement -->
+    <footer class="footer-traitement mt-5 pt-4">
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <!-- Bloc 1 -->
+                <div class="col-md-4">
+                    <h5 class="footer-title">Outils de Traitement Mathématique</h5>
+                    <p class="footer-text">
+                        Module interactif de calcul scientifique pour les étudiants en
+                        Sciences Informatiques Appliquées (SIA).
+                    </p>
+                    <p class="footer-text small">
+                        Calcul côté client — JavaScript — Résultats immédiats.
+                    </p>
+                </div>
+
+                <!-- Bloc 2 -->
+                <div class="col-md-4">
+                    <h5 class="footer-title">Fonctions disponibles</h5>
+                    <ul class="footer-list">
+                        <li>Conversion binaire</li>
+                        <li>Factorielle & puissances</li>
+                        <li>Logarithmes & exponentielle</li>
+                        <li>Statistiques (min, max, moyenne)</li>
+                        <li>Historique exportable CSV</li>
+                    </ul>
+                </div>
+
+                <!-- Bloc 3 -->
+                <div class="col-md-4">
+                    <h5 class="footer-title">Cadre académique</h5>
+                    <p class="footer-text">
+                        IFOAD — Université Joseph Ki-Zerbo<br>
+                        Formation SIA — Licence & Master
+                    </p>
+
+                    <div class="footer-badges">
+                        <span class="badge bg-primary">SIA</span>
+                        <span class="badge bg-success">Calcul</span>
+                        <span class="badge bg-info text-dark">JS</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer-sep">
+
+            <!-- Bas de footer -->
+            <div class="footer-bottom text-center">
+
+                <div class="mb-2">
+                    <a href="index.html" class="footer-link">Accueil</a>
+                    <a href="documentation.html" class="footer-link">Documentation</a>
+                    <a href="programme/l1.html" class="footer-link">Programme</a>
+                    <a href="contact.html" class="footer-link">Contact</a>
+                </div>
+
+                <p class="small mb-1">
+                    © 2025-2026 — IFOAD-UJKZ — Plateforme pédagogique SIA
+                </p>
+
+                <p class="small footer-date">
+                    Date : <span id="date"></span>
+                </p>
+
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const dateEl = document.getElementById('date');
+            if (!dateEl) return;
+            const opt = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            dateEl.textContent = new Date().toLocaleDateString('fr-FR', opt);
+        });
+    </script>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/traitement.js"></script>
+</body>
+
+</html>

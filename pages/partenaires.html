@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Partenaires — IFOAD-UJKZ</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Leaflet (carte interactive) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Styles spécifiques -->
+    <link href="../css/partenaires.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header + Navigation (complet) -->
+    <header>
+        <div class="logo-bar d-flex justify-content-between align-items-center p-2 bg-white">
+            <div class="logo-left">
+                <a href="index.html"><img src="../images/logo_ujkz.png" alt="Logo Université Joseph Ki-Zerbo"
+                        height="56"></a>
+            </div>
+
+            <h4 class="m-0 text-center flex-grow-1 truncate">Institut de Formation Ouverte à Distance — Université
+                Joseph Ki-Zerbo</h4>
+
+            <div class="logo-right">
+                <a href="index.html"><img src="../images/logo_ifoad.png" alt="Logo IFOAD" height="56"></a>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" role="navigation" aria-label="Navigation principale">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Basculer la navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="historiqueDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Historique</a>
+                            <ul class="dropdown-menu" aria-labelledby="historiqueDropdown">
+                                <li><a class="dropdown-item" href="historique/ujkz.html">UJKZ</a></li>
+                                <li><a class="dropdown-item" href="historique/ifoad.html">IFOAD</a></li>
+                                <li><a class="dropdown-item" href="historique/sia.html">Licence SIA</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="formationsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Formations</a>
+                            <ul class="dropdown-menu" aria-labelledby="formationsDropdown">
+                                <li><a class="dropdown-item" href="formations/licence.html">Licence</a></li>
+                                <li><a class="dropdown-item" href="formations/master.html">Master</a></li>
+                                <li><a class="dropdown-item" href="formations/debouches.html">Débouchés</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link active" href="partenaires.html">Partenaires</a></li>
+                        <li class="nav-item"><a class="nav-link" href="documentation.html">Documentation</a></li>
+                        <li class="nav-item"><a class="nav-link" href="etablissements.html">Établissements</a></li>
+                        <li class="nav-item"><a class="nav-link" href="traitement.html">Traitement</a></li>
+                        <li class="nav-item"><a class="nav-link" href="admission.html">Admission</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="programmeDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Programme</a>
+                            <ul class="dropdown-menu" aria-labelledby="programmeDropdown">
+                                <li><a class="dropdown-item" href="programme/l1.html">Licence 1</a></li>
+                                <li><a class="dropdown-item" href="programme/l2.html">Licence 2</a></li>
+                                <li><a class="dropdown-item" href="programme/l3.html">Licence 3</a></li>
+                                <li><a class="dropdown-item" href="programme/m1.html" target="_blank">Master 1</a></li>
+                                <li><a class="dropdown-item" href="programme/m2.html" target="_blank">Master 2</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="personnelDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Personnel</a>
+                            <ul class="dropdown-menu" aria-labelledby="personnelDropdown">
+                                <li><a class="dropdown-item" href="personnel/enseignants.html">Enseignants</a></li>
+                                <li><a class="dropdown-item" href="personnel/atos.html">Personnel ATOS</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="actualites.html">Actualités</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <header class="page-header mb-4">
+            <div>
+                <h1 class="h4">Partenaires</h1>
+                <p class="lead">Réseau d'entreprises, institutions et organisations partenaires. Cliquez sur un logo
+                    pour ouvrir la fiche détaillée.</p>
+            </div>
+        </header>
+
+        <!-- Actions / filtres -->
+        <section class="mb-4">
+            <div class="row g-3 align-items-center">
+                <div class="col-md-8">
+                    <div class="btn-group" role="tablist" aria-label="Filtrer partenaires">
+                        <button class="btn btn-outline-primary" data-filter="all">Tous</button>
+                        <button class="btn btn-outline-primary" data-filter="academique">Académique</button>
+                        <button class="btn btn-outline-primary" data-filter="industrie">Industrie</button>
+                        <button class="btn btn-outline-primary" data-filter="institutionnel">Institutionnel</button>
+                        <button class="btn btn-outline-primary" data-filter="international">International</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4 text-md-end">
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-search"></i></span>
+                        <input id="partnerSearch" class="form-control" type="search"
+                            placeholder="Rechercher partenaire (nom, compétence, ville)"
+                            aria-label="Recherche partenaires">
+                        <button id="clearPartnerSearch" class="btn btn-outline-secondary" type="button"
+                            title="Effacer">Effacer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid logos cliquables -->
+        <section class="mb-5">
+            <h2 class="h5 mb-3">Nos partenaires (exemples)</h2>
+
+            <div class="partners-grid" aria-live="polite">
+                <!-- CAMES -->
+                <div class="partner-card" tabindex="0" data-category="institutionnel,international" data-name="CAMES"
+                    data-url="https://www.cames.org" data-address="Ouagadougou (siège régional) — adresse à préciser"
+                    data-phone="+226 70 00 00 10" data-email="contact@cames.org" data-lat="12.3657" data-lng="-1.5333"
+                    data-description="Conseil Africain et Malgache pour l'Enseignement Supérieur — coopération académique, reconnaissance des diplômes, programmes communs et échanges.">
+                    <img src="../images/cames.png" alt="Logo CAMES" class="partner-logo">
+                    <div class="partner-meta">
+                        <strong class="partner-name">CAMES</strong>
+                        <div class="partner-tag">Institutionnel</div>
+                    </div>
+                </div>
+
+                <!-- IBAM -->
+                <div class="partner-card" tabindex="0" data-category="academique" data-name="IBAM"
+                    data-url="https://legrandfrere.africa/etablissement/institut-burkinabe-des-arts-et-metiers-ibam/"
+                    data-address="Ouagadougou — adresse à préciser" data-phone="+226 70 00 00 11"
+                    data-email="contact@ibam.example" data-lat="12.3600" data-lng="-1.5200"
+                    data-description="Institut / Bureau IBAM — collaboration sur la formation professionnelle, stages et projets de recherche appliquée.">
+                    <img src="../images/ibam.png" alt="Logo IBAM" class="partner-logo">
+                    <div class="partner-meta">
+                        <strong class="partner-name">IBAM</strong>
+                        <div class="partner-tag">Académique</div>
+                    </div>
+                </div>
+
+                <!-- SEA -->
+                <div class="partner-card" tabindex="0" data-category="industrie" data-name="SEA"
+                    data-url="https://www.ujkz.bf/rt-faculty/ufr-sea/" data-address="Ouagadougou — adresse à préciser"
+                    data-phone="+226 70 00 00 12" data-email="contact@sea.example" data-lat="12.3700" data-lng="-1.5400"
+                    data-description="SEA — Partenaire industriel pour stages, accès à plateformes et projets collaboratifs.">
+                    <img src="../images/sea.png" alt="Logo SEA" class="partner-logo">
+                    <div class="partner-meta">
+                        <strong class="partner-name">SEA</strong>
+                        <div class="partner-tag">Académique</div>
+                    </div>
+                </div>
+
+                <!-- Orange Burkina -->
+                <div class="partner-card" tabindex="0" data-category="industrie,international"
+                    data-name="Orange Burkina" data-url="https://www.orange.com"
+                    data-address="Ouagadougou — siège local" data-phone="+226 25 30 00 30"
+                    data-email="contact@orange.bf" data-lat="12.3605" data-lng="-1.5340"
+                    data-description="Opérateur télécom partenaire pour projets numériques, stages et accès à infrastructures de communication.">
+                    <img src="../images/orange.png" alt="Logo Orange Burkina" class="partner-logo">
+                    <div class="partner-meta">
+                        <strong class="partner-name">Orange Burkina</strong>
+                        <div class="partner-tag">Industrie</div>
+                    </div>
+                </div>
+
+                <!-- MTN Burkina -->
+                <div class="partner-card" tabindex="0" data-category="industrie" data-name="MTN Burkina"
+                    data-url="https://www.mtn.com" data-address="Ouagadougou — siège local"
+                    data-phone="+226 25 30 00 40" data-email="contact@mtn.bf" data-lat="12.3620" data-lng="-1.5320"
+                    data-description="Opérateur télécom impliqué dans des actions de formation et d'insertion professionnelle.">
+                    <img src="../images/mtn.png" alt="Logo MTN Burkina" class="partner-logo">
+                    <div class="partner-meta">
+                        <strong class="partner-name">MTN Burkina</strong>
+                        <div class="partner-tag">Industrie</div>
+                    </div>
+                </div>
+
+                <!-- CloudServices (exemple) -->
+                <div class="partner-card" tabindex="0" data-category="industrie" data-name="CloudServices"
+                    data-url="https://fasocloud.site/" data-address="Ouagadougou — siège" data-phone="+226 70 00 00 03"
+                    data-email="sales@cloudservices.example" data-lat="12.3680" data-lng="-1.5360"
+                    data-description="Fournisseur cloud pour environnements de TP, crédits cloud pour étudiants et support technique.">
+                    <img src="../images/cloud.png" alt="Logo CloudServices" class="partner-logo">
+                    <div class="partner-meta">
+                        <strong class="partner-name">CloudServices</strong>
+                        <div class="partner-tag">Industrie</div>
+                    </div>
+                </div>
+
+                <!-- Université Partenaire -->
+                <div class="partner-card" tabindex="0" data-category="academique,international"
+                    data-name="Université Partenaire" data-url="https://www.auf.org/"
+                    data-address="Campus Centre — Ouagadougou" data-phone="+226 70 00 00 02"
+                    data-email="partenariat@univ.example" data-lat="12.3590" data-lng="-1.5250"
+                    data-description="Co-encadrement de mémoires, échanges académiques et programmes conjoints.">
+                    <img src="../images/univer.png" alt="Logo Université Partenaire" class="partner-logo">
+                    <div class="partner-meta">
+                        <strong class="partner-name">Université Partenaire</strong>
+                        <div class="partner-tag">Académique</div>
+                    </div>
+                </div>
+
+                <!-- UNICEF (exemple institutionnel international) -->
+                <div class="partner-card" tabindex="0" data-category="institutionnel,international"
+                    data-name="UNICEF Burkina" data-url="https://www.unicef.org"
+                    data-address="Ouagadougou — bureau national" data-phone="+226 25 30 00 50"
+                    data-email="contact@unicef.bf" data-lat="12.3660" data-lng="-1.5300"
+                    data-description="Partenariat pour projets éducatifs, inclusion numérique et financement de programmes pédagogiques.">
+                    <img src="../images/unicef.png" alt="Logo UNICEF Burkina" class="partner-logo">
+                    <div class="partner-meta">
+                        <strong class="partner-name">UNICEF Burkina</strong>
+                        <div class="partner-tag">Institutionnel</div>
+                    </div>
+                </div>
+
+                <!-- Ajoutez d'autres partenaires ici -->
+            </div>
+        </section>
+
+        <!-- Carte interactive et contacts -->
+        <section class="mb-5">
+            <div class="row g-3">
+                <div class="col-lg-7">
+                    <h2 class="h5 mb-3">Carte interactive</h2>
+                    <div id="partnersMap" class="map-placeholder" role="region" aria-label="Carte des partenaires">
+                    </div>
+                    <p class="small text-muted mt-2">Cliquez sur un marqueur pour ouvrir la fiche partenaire.</p>
+                </div>
+
+                <div class="col-lg-5">
+                    <h2 class="h5 mb-3">Contacts rapides</h2>
+                    <ul class="list-unstyled contacts-list" aria-live="polite">
+                        <!-- Rempli dynamiquement par JS -->
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal affichant la description du partenariat -->
+        <div class="modal fade" id="partnerModal" tabindex="-1" aria-labelledby="partnerModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 id="partnerModalLabel" class="modal-title">Partenaire</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="d-flex gap-3 align-items-start">
+                            <img id="partnerModalLogo" src="" alt="" class="modal-logo">
+                            <div>
+                                <p id="partnerModalDesc" class="mb-2"></p>
+                                <p class="mb-1"><strong>Adresse :</strong> <span id="partnerModalAddress"></span></p>
+                                <p class="mb-1"><strong>Téléphone :</strong> <a id="partnerModalPhone" href="#"></a></p>
+                                <p class="mb-1"><strong>Email :</strong> <a id="partnerModalEmail" href="#"></a></p>
+                                <p class="mb-1"><strong>Site :</strong> <a id="partnerModalSite" href="#"
+                                        target="_blank" rel="noopener"></a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button id="partnerModalDirections" type="button"
+                            class="btn btn-outline-primary">Itinéraire</button>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mb-5">
+            <a href="admission.html" class="btn btn-lg btn-primary me-2">Voir nos formations</a>
+            <a href="contact.html" class="btn btn-lg btn-outline-secondary">Contacter le service partenariats</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="../images/logo_ifoad.png" alt="IFOAD" height="60" />
+                    <h5>IFOAD-UJKZ</h5>
+                    <p>Institut de Formation Ouverte à Distance<br />Université Joseph Ki-Zerbo</p>
+                    <p>&copy; 2025-2026 | Tous droits réservés</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li>Email : <a href="mailto:ifo-ad@ujkz.bf" class="text-white">ifo-ad@ujkz.bf</a></li>
+                        <li>Téléphone : +226 25 30 00 00</li>
+                        <li>Adresse : Ouagadougou, Burkina Faso</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Informations</h5>
+                    <p>Universités publiques du Burkina Faso :</p>
+                    <ul class="list-unstyled">
+                        <li>Université Joseph Ki-Zerbo</li>
+                        <li>Université Thomas Sankara</li>
+                        <li>Université Norbert Zongo</li>
+                        <li>Université Nazi Boni</li>
+                        <li>Université de Fada N'Gourma</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="border-light" />
+            <div class="text-center mb-3">
+                <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+            </div>
+
+            <div class="text-center">
+                Date actuelle : <span id="date"></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../js/partenaires.js"></script>
+</body>
+
+</html>

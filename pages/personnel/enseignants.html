@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Enseignants — IFOAD-UJKZ</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../../css/personnel.css" rel="stylesheet">
+    <style>
+        /* style additionnel pour cohérence visuelle (placeholder sans image réelle) */
+        .avatar-placeholder {
+            width: 72px;
+            height: 72px;
+            background-color: #e9ecef;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: #6c757d;
+            text-transform: uppercase;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header (menu commun) -->
+    <header class="mb-3">
+        <div class="logo-bar d-flex justify-content-between align-items-center p-2 bg-white">
+            <div><a href="../index.html"><img src="../../images/logo_ujkz.png" alt="Logo UJKZ" height="56"></a></div>
+            <h4 class="m-0 text-center flex-grow-1">Institut de Formation Ouverte à Distance — Université Joseph
+                Ki-Zerbo</h4>
+            <div><a href="../index.html"><img src="../../images/logo_ifoad.png" alt="Logo IFOAD" height="56"></a></div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" role="navigation" aria-label="Navigation principale">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Basculer la navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="historiqueDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Historique</a>
+                            <ul class="dropdown-menu" aria-labelledby="historiqueDropdown">
+                                <li><a class="dropdown-item" href="../historique/ujkz.html">UJKZ</a></li>
+                                <li><a class="dropdown-item" href="../historique/ifoad.html">IFOAD</a></li>
+                                <li><a class="dropdown-item" href="../historique/sia.html">Licence SIA</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="formationsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Formations</a>
+                            <ul class="dropdown-menu" aria-labelledby="formationsDropdown">
+                                <li><a class="dropdown-item" href="../formations/licence.html">Licence</a></li>
+                                <li><a class="dropdown-item" href="../formations/master.html">Master</a></li>
+                                <li><a class="dropdown-item" href="../formations/debouches.html">Débouchés</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="../partenaires.html">Partenaires</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../documentation.html">Documentation</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../etablissements.html">Établissements</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../traitement.html">Traitement</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../admission.html">Admission</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="programmeDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Programme</a>
+                            <ul class="dropdown-menu" aria-labelledby="programmeDropdown">
+                                <li><a class="dropdown-item" href="../programme/l1.html">Licence 1</a></li>
+                                <li><a class="dropdown-item" href="../programme/l2.html">Licence 2</a></li>
+                                <li><a class="dropdown-item" href="../programme/l3.html">Licence 3</a></li>
+                                <li><a class="dropdown-item" href="../programme/m1.html" target="_blank">Master 1</a>
+                                </li>
+                                <li><a class="dropdown-item" href="../programme/m2.html" target="_blank">Master 2</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" id="personnelDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Personnel</a>
+                            <ul class="dropdown-menu" aria-labelledby="personnelDropdown">
+                                <li><a class="dropdown-item" href="enseignants.html">Enseignants</a></li>
+                                <li><a class="dropdown-item" href="atos.html">Personnel ATOS</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="../actualites.html">Actualités</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="container">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <div>
+                <h1 class="h4 mb-0">Fiches enseignants</h1>
+                <p class="small text-muted mb-0">Photo, grade, spécialité, modules enseignés, fonction et contact
+                    professionnel.</p>
+            </div>
+            <div class="d-flex gap-2 align-items-center"> <input id="searchInput" class="form-control form-control-sm"
+                    placeholder="Rechercher nom, module, spécialité ou fonction" style="min-width:260px"> </div>
+        </div>
+        <section id="teachersGrid" class="row g-3">
+            <!-- 1 -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Amadou Traoré"
+                data-modules="Mathématiques 1, Algèbre 1" data-specialty="Mathématiques"
+                data-function="Responsable pédagogique L1 — Supervise les contenus mathématiques et coordonne les évaluations.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3"> <img src="../../images/françois.jpg"
+                            alt="Photo Pr Françoise OUEDRAOGO" class="avatar">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Pr Françoise OUEDRAOGO</h3>
+                                    <div class="small text-muted">Maîtresse de conférences</div>
+                                </div> <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS001">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Mathématiques</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Mathématiques 1, Algèbre
+                                    1</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable pédagogique L1 — Supervise les
+                                contenus mathématiques et coordonne les évaluations.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:françoise@ujkz.bf">françoise@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 2 -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Gouagnon KOUALA"
+                data-modules="Informatique 1, Algorithmique et Programmation" data-specialty="Informatique"
+                data-function="Directrice du département Informatique — Conçoit les parcours et supervise les projets pédagogiques.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3"> <img src="../../images/kouala.jpeg"
+                            alt="Photo Dr. Gouagnon KOUALA" class="avatar">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Gouagnon KOUALA</h3>
+                                    <div class="small text-muted">Professeur titulaire</div>
+                                </div> <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS002">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Informatique</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Informatique 1,
+                                    Algorithmique et Programmation</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Directeur du département Informatique — Conçoit
+                                les parcours et supervise les projets pédagogiques.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:kouala@ujkz.bf">kouala@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 3 -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Issa Kaboré"
+                data-modules="Physique 1, Chimie générale" data-specialty="Physique"
+                data-function="Coordinateur des TP — Responsable des laboratoires et de la sécurité expérimentale.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="card-body d-flex gap-3">
+                            <div class="avatar-placeholder">AKK</div>
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h3 class="h6 mb-1">Dr. Abdoul Karim KAGONE</h3>
+                                        <div class="small text-muted">Maître de conférences</div>
+                                    </div> <button class="btn btn-sm btn-outline-info btn-details"
+                                        data-code="ENS003">Détails</button>
+                                </div>
+                                <p class="mb-1"><strong>Spécialité</strong> : Physique</p>
+                                <p class="mb-1"><strong>Modules</strong> : <span class="modules">Physique 1, Chimie
+                                        générale</span></p>
+                                <p class="mb-1"><strong>Fonction</strong> : Coordinateur des TP — Responsable des
+                                    laboratoires et de la sécurité expérimentale.</p>
+                                <p class="mb-0"><strong>Contact</strong> : <a
+                                        href="mailto:karim@ujkz.bf">karim@ujkz.bf</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+            </article>
+            <!-- 4 -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Pr. Marie Zongo"
+                data-modules="Statistiques descriptives, Probabilités" data-specialty="Statistiques"
+                data-function="Responsable des évaluations — Conçoit les grilles d'évaluation et coordonne les jurys.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3"> <img src="../../images/urbain.jpeg" alt="Photo Pr. Marie Zongo"
+                            class="avatar">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Urbain TRAORE</h3>
+                                    <div class="small text-muted">Docteur</div>
+                                </div> <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS004">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Statistiques</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Statistiques descriptives,
+                                    Probabilités</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable des évaluations — Conçoit les
+                                grilles d'évaluation et coordonne les jurys.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:urbain@ujkz.bf">urbain@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 5 -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Ousmane Sawadogo"
+                data-modules="Structures de données, Bases de données" data-specialty="Informatique"
+                data-function="Responsable des travaux dirigés — Supervise les TD et l'encadrement des projets pratiques.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3"> <img src="../../images/somda.jpeg"
+                            alt="Photo Dr. Ousmane Sawadogo" class="avatar">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Florent SOMDA</h3>
+                                    <div class="small text-muted">Maître de conférences</div>
+                                </div> <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS005">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Informatique</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Structures de données,
+                                    Bases de données</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable des travaux dirigés — Supervise les
+                                TD et l'encadrement des projets pratiques.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a href="mailto:somda@ujkz.bf">somda@ujkz.bf</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 6 -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Pr. Awa Koné"
+                data-modules="Génie logiciel 1, Génie logiciel 2" data-specialty="Génie logiciel"
+                data-function="Responsable des projets tutorés — Encadre les équipes et valide les sujets de projet.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3"> <img src="../../images/athur.jpg" alt="Photo Pr. Awa Koné"
+                            class="avatar">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Athur SAWADOGO</h3>
+                                    <div class="small text-muted">Docteur</div>
+                                </div> <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS006">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Génie logiciel</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Génie logiciel 1, Génie
+                                    logiciel 2</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable des projets tutorés — Encadre les
+                                équipes et valide les sujets de projet.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a href="mailto:athur@ujkz.bf">athur@ujkz.bf</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 7 -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. DABONE"
+                data-modules="Réseaux informatiques 1, Réseaux informatiques 2" data-specialty="Réseaux"
+                data-function="Responsable infrastructure réseau — Gère les laboratoires réseau et les équipements pédagogiques.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="card-body d-flex gap-3">
+                            <div class="avatar-placeholder">Dr D</div>
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h3 class="h6 mb-1">Dr. DABONE</h3>
+                                        <div class="small text-muted">Maître de conférences</div>
+                                    </div> <button class="btn btn-sm btn-outline-info btn-details"
+                                        data-code="ENS007">Détails</button>
+                                </div>
+                                <p class="mb-1"><strong>Spécialité</strong> : Réseaux</p>
+                                <p class="mb-1"><strong>Modules</strong> : <span class="modules">Réseaux informatiques
+                                        1,
+                                        Réseaux informatiques 2</span></p>
+                                <p class="mb-1"><strong>Fonction</strong> : Responsable infrastructure réseau — Gère les
+                                    laboratoires réseau et les équipements pédagogiques.</p>
+                                <p class="mb-0"><strong>Contact</strong> : <a
+                                        href="mailto:dabone@ujkz.bf">dabone@ujkz.bf</a></p>
+                            </div>
+                        </div>
+                    </div>
+            </article>
+            <!-- 8 -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Daouda KONANE"
+                data-modules="Traitement du signal, Théorie des systèmes" data-specialty="Traitement du signal"
+                data-function="Responsable séminaires — Organise les séminaires disciplinaires et les conférences invitées.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="card-body d-flex gap-3">
+                            <div class="avatar-placeholder">DK</div>
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h3 class="h6 mb-1">Dr. Daouda KONANE</h3>
+                                        <div class="small text-muted">Professeur</div>
+                                    </div> <button class="btn btn-sm btn-outline-info btn-details"
+                                        data-code="ENS008">Détails</button>
+                                </div>
+                                <p class="mb-1"><strong>Spécialité</strong> : Traitement du signal</p>
+                                <p class="mb-1"><strong>Modules</strong> : <span class="modules">Traitement du signal,
+                                        Théorie des systèmes</span></p>
+                                <p class="mb-1"><strong>Fonction</strong> : Responsable séminaires — Organise les
+                                    séminaires
+                                    disciplinaires et les conférences invitées.</p>
+                                <p class="mb-0"><strong>Contact</strong> : <a
+                                        href="mailto:daoudakonane@ujkz.bf">daoudakonane@ujkz.bf</a></p>
+                            </div>
+                        </div>
+                    </div>
+            </article>
+            <!-- 9 : Dr. Inoussa MALGOURBI (existant) -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Inoussa MALGOUBRI"
+                data-modules="Anglais, Communication scientifique" data-specialty="Anglais"
+                data-function="Responsable recherche — Coordonne les activités de recherche et les stages de master.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <img src="../../images/malgoubri.jpeg" alt="Photo Dr. Inoussa Malgoubri" class="avatar"
+                            loading="lazy" width="72" height="72">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Inoussa MALGOUBRI</h3>
+                                    <div class="small text-muted">Maître de conférences</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS009">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Anglais</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Anglais, Communication
+                                    scientifique</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable recherche — Coordonne les activités
+                                de recherche et les stages de master.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:inoussa@ujkz.bf">inoussa@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 10 : Dr. Serges SONFACK (existant) -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Serges SONFACK"
+                data-modules="Théorie des graphes, Algorithmes sur graphes" data-specialty="Théorie des graphes"
+                data-function="Responsable encadrement — Supervise l'encadrement pédagogique des projets tutorés et les soutenances.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <img src="../../images/sonfack.jpg" alt="Photo Dr. Serges SONFACK" class="avatar">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Serges SONFACK</h3>
+                                    <div class="small text-muted">Professeur</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS010">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Théorie des graphes</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Théorie des graphes,
+                                    Algorithmes sur graphes</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable encadrement — Supervise
+                                l'encadrement pédagogique des projets tutorés et les soutenances.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:serges@ujkz.bf">serges@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ========== AJOUT DES PROFESSEURS ABSENTS (sans photo réelle, placeholder) ========== -->
+            <!-- 11 : GOUAYON ROALA (prénom: KOALA, nom: GOUAYON) -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Koala GOUAYON"
+                data-modules="Mathématiques financières, Analyse numérique" data-specialty="Mathématiques appliquées"
+                data-function="Chargé de cours — Intervient en licence mathématiques.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">FD</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Pr. Fatou Diabaté</h3>
+                                    <div class="small text-muted">Maître-assistant</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS011">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Mathématiques appliquées</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Mathématiques financières,
+                                    Analyse numérique</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Chargé de cours — Intervient en licence
+                                mathématiques.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:r.gouayon@ujkz.bf">fatou@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 12 : SYLVAIN ZONGO -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Sylvain ZONGO"
+                data-modules="Biochimie, Biologie cellulaire" data-specialty="Biologie"
+                data-function="Enseignant-chercheur — encadre les travaux pratiques de biologie.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">SZ</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Sylvain ZONGO</h3>
+                                    <div class="small text-muted">Chargé de cours</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS012">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Biologie</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Biochimie, Biologie
+                                    cellulaire</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignant-chercheur — encadre les travaux
+                                pratiques de biologie.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:sylvain.zongo@ujkz.bf">sylvain.zongo@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 13 : TELESPHORE TIENDREBEOGO -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Télosphore TIENDREBEOGO"
+                data-modules="Chimie organique, Chimie minérale" data-specialty="Chimie"
+                data-function="Responsable des laboratoires de chimie.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">TT</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Télosphore TIENDREBEOGO</h3>
+                                    <div class="small text-muted">Maître de conférences</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS013">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Chimie</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Chimie organique, Chimie
+                                    minérale</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable des laboratoires de chimie.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:t.tiendrebeogo@ujkz.bf">t.tiendrebeogo@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 14 : DRISSA ZONGO -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Drissa ZONGO"
+                data-modules="Géologie, Pétrologie" data-specialty="Géosciences"
+                data-function="Coordinateur des sorties terrain.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">DZ</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Drissa ZONGO</h3>
+                                    <div class="small text-muted">Chargé de recherche</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS014">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Géosciences</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Géologie, Pétrologie</span>
+                            </p>
+                            <p class="mb-1"><strong>Fonction</strong> : Coordinateur des sorties terrain.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:drissa.zongo@ujkz.bf">drissa.zongo@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 15 : ISSA TRAORE -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Issa TRAORE"
+                data-modules="Physique quantique, Mécanique" data-specialty="Physique théorique"
+                data-function="Responsable des enseignements de physique fondamentale.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">IT</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Issa TRAORE</h3>
+                                    <div class="small text-muted">Professeur</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS015">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Physique théorique</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Physique quantique,
+                                    Mécanique</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable des enseignements de physique
+                                fondamentale.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:issa.traore@ujkz.bf">issa.traore@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 16 : NOUFOU GNAMPA -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Noufou GNAMPA"
+                data-modules="Économie générale, Microéconomie" data-specialty="Sciences économiques"
+                data-function="Enseignant vacataire — cours d'économie.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">NG</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Noufou GNAMPA</h3>
+                                    <div class="small text-muted">Maître-assistant</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS016">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Sciences économiques</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Économie générale,
+                                    Microéconomie</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignant vacataire — cours d'économie.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:noufou.gnampa@ujkz.bf">noufou.gnampa@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 17 : PAUL IDO -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Paul IDO"
+                data-modules="Philosophie, Éthique" data-specialty="Philosophie"
+                data-function="Enseignant de culture générale — cours de philosophie des sciences.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">PI</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Paul IDO</h3>
+                                    <div class="small text-muted">Docteur</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS017">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Philosophie</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Philosophie, Éthique</span>
+                            </p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignant de culture générale — cours de
+                                philosophie des sciences.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:paul.ido@ujkz.bf">paul.ido@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 18 : LANDRY SAWADOGO (Féminin) -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Landry SAWADOGO"
+                data-modules="Linguistique, Littérature" data-specialty="Lettres modernes"
+                data-function="Enseignante de français — responsable des cours de communication écrite.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">LS</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Landry SAWADOGO</h3>
+                                    <div class="small text-muted">Maîtresse de conférences</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS018">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Lettres modernes</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Linguistique,
+                                    Littérature</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignante de français — responsable des cours
+                                de communication écrite.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:landry.sawadogo@ujkz.bf">landry.sawadogo@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 19 : SAOUDATA BOUGMA -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Saoudata BOUGMA"
+                data-modules="Droit public, Droit constitutionnel" data-specialty="Droit"
+                data-function="Enseignante vacataire — cours de droit en licence.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">SB</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Saoudata BOUGMA</h3>
+                                    <div class="small text-muted">Chargée de cours</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS019">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Droit</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Droit public, Droit
+                                    constitutionnel</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignante vacataire — cours de droit en
+                                licence.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:s.bougma@ujkz.bf">s.bougma@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 20 : SALIFOU NEBIE -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Salifou NEBIE"
+                data-modules="Systèmes d'information, Analyse et conception" data-specialty="Informatique de gestion"
+                data-function="Chef de département adjoint — supervise les projets tutorés.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">SN</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Salifou NEBIE</h3>
+                                    <div class="small text-muted">Maître de conférences</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS020">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Informatique de gestion</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Systèmes d'information,
+                                    Analyse et conception</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Chef de département adjoint — supervise les
+                                projets tutorés.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:salifou.nebie@ujkz.bf">salifou.nebie@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 21 : THEODORE DAMA -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Théodore DAMA"
+                data-modules="Mécanique des fluides, Thermodynamique" data-specialty="Énergétique"
+                data-function="Responsable des enseignements de thermodynamique.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">TD</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Théodore DAMA</h3>
+                                    <div class="small text-muted">Chargé de cours</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS021">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Énergétique</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Mécanique des fluides,
+                                    Thermodynamique</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable des enseignements de
+                                thermodynamique.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:theodore.dama@ujkz.bf">theodore.dama@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 22 : YACOUBA KYELEM -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Yacouba KYELEM"
+                data-modules="Gestion des entreprises, Marketing" data-specialty="Gestion"
+                data-function="Enseignant vacataire — intervenant en gestion.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">YK</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Yacouba KYELEM</h3>
+                                    <div class="small text-muted">Maître-assistant</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS022">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Gestion</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Gestion des entreprises,
+                                    Marketing</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignant vacataire — intervenant en gestion.
+                            </p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:yacouba.kyelem@ujkz.bf">yacouba.kyelem@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 23 : SALIFOU OUEDRAOGO -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Salifou OUEDRAOGO"
+                data-modules="Programmation web, Développement mobile" data-specialty="Développement"
+                data-function="Coordinateur des enseignements de développement web.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">SO</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Salifou OUEDRAOGO</h3>
+                                    <div class="small text-muted">Chargé de cours</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS023">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Développement</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Programmation web,
+                                    Développement mobile</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Coordinateur des enseignements de développement
+                                web.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:salifou.ouedraogo@ujkz.bf">salifou.ouedraogo@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 24 : WENDYAM ZONGO -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Wendyam ZONGO"
+                data-modules="Réseaux sans fil, Sécurité" data-specialty="Télécommunications"
+                data-function="Enseignant chercheur — spécialiste réseaux.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">WZ</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Wendyam ZONGO</h3>
+                                    <div class="small text-muted">Maître de conférences</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS024">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Télécommunications</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Réseaux sans fil,
+                                    Sécurité</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignant chercheur — spécialiste réseaux.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:wendyam.zongo@ujkz.bf">wendyam.zongo@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 25 : ZAKARIA SAWADOGO -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Zakaria SAWADOGO"
+                data-modules="Algorithmique avancée, Complexité" data-specialty="Informatique théorique"
+                data-function="Responsable du module Algorithmique avancée.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">ZS</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Zakaria SAWADOGO</h3>
+                                    <div class="small text-muted">Professeur</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS025">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Informatique théorique</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Algorithmique avancée,
+                                    Complexité</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable du module Algorithmique avancée.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:zakaria.sawadogo@ujkz.bf">zakaria.sawadogo@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 26 : D. DONALD ARTHUR TRAORE -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Donald Arthur TRAORE"
+                data-modules="Intelligence artificielle, Data mining" data-specialty="IA"
+                data-function="Responsable des enseignements d'intelligence artificielle.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">DA</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Donald Arthur TRAORE</h3>
+                                    <div class="small text-muted">Maître de conférences</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS026">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : IA</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Intelligence artificielle,
+                                    Data mining</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable des enseignements d'intelligence
+                                artificielle.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:donald.traore@ujkz.bf">donald.traore@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 27 : URBAIN ATAKY -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Urbain ATAKY"
+                data-modules="Électronique, Électrotechnique" data-specialty="Génie électrique"
+                data-function="Enseignant — responsable des TP d'électronique.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">UA</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Urbain ATAKY</h3>
+                                    <div class="small text-muted">Chargé de cours</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS027">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Génie électrique</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Électronique,
+                                    Électrotechnique</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignant — responsable des TP d'électronique.
+                            </p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:urbain.ataky@ujkz.bf">urbain.ataky@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 28 : STEVE KALMOGO -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Steve KALMOGO"
+                data-modules="Cryptographie, Sécurité des systèmes" data-specialty="Cybersécurité"
+                data-function="Enseignant-chercheur en cybersécurité.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">SK</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Steve KALMOGO</h3>
+                                    <div class="small text-muted">Maître de conférences</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS028">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Cybersécurité</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Cryptographie, Sécurité des
+                                    systèmes</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignant-chercheur en cybersécurité.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:steve.kalmogo@ujkz.bf">steve.kalmogo@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 29 : ROLAND OUOBA -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Roland OUOBA"
+                data-modules="Systèmes embarqués, Robotique" data-specialty="Robotique"
+                data-function="Responsable du laboratoire de robotique.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">RO</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Roland OUOBA</h3>
+                                    <div class="small text-muted">Chargé de cours</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS029">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Robotique</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Systèmes embarqués,
+                                    Robotique</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Responsable du laboratoire de robotique.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:roland.ouoba@ujkz.bf">roland.ouoba@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 30 : FABRICE LOYARA -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Fabrice LOYARA"
+                data-modules="Compilation, Langages formels" data-specialty="Informatique"
+                data-function="Enseignant — cours de compilation et langages.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">FL</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Fabrice LOYARA</h3>
+                                    <div class="small text-muted">Maître-assistant</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS030">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Informatique</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Compilation, Langages
+                                    formels</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignant — cours de compilation et langages.
+                            </p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:fabrice.loyara@ujkz.bf">fabrice.loyara@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 31 : BERNADI YVES RABO -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Bernadi Yves RABO"
+                data-modules="Statistiques inférentielles, Économétrie" data-specialty="Statistiques"
+                data-function="Chercheur associé — méthodes quantitatives.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">BR</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Bernadi Yves RABO</h3>
+                                    <div class="small text-muted">Chargé de recherche</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS031">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Statistiques</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Statistiques
+                                    inférentielles, Économétrie</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Chercheur associé — méthodes quantitatives.</p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:yves.rabo@ujkz.bf">yves.rabo@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 32 : NOUFOU TUTTATAN -->
+            <article class="col-12 col-md-6 col-lg-4 teacher-card" data-name="Dr. Noufou TUTTATAN"
+                data-modules="Systèmes d'exploitation, Administration système" data-specialty="Systèmes"
+                data-function="Enseignant — responsable des enseignements Unix.">
+                <div class="card h-100">
+                    <div class="card-body d-flex gap-3">
+                        <div class="avatar-placeholder">NT</div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h3 class="h6 mb-1">Dr. Noufou TUTTATAN</h3>
+                                    <div class="small text-muted">Maître de conférences</div>
+                                </div>
+                                <button class="btn btn-sm btn-outline-info btn-details"
+                                    data-code="ENS032">Détails</button>
+                            </div>
+                            <p class="mb-1"><strong>Spécialité</strong> : Systèmes</p>
+                            <p class="mb-1"><strong>Modules</strong> : <span class="modules">Systèmes d'exploitation,
+                                    Administration système</span></p>
+                            <p class="mb-1"><strong>Fonction</strong> : Enseignant — responsable des enseignements Unix.
+                            </p>
+                            <p class="mb-0"><strong>Contact</strong> : <a
+                                    href="mailto:noufou.tuttatan@ujkz.bf">noufou.tuttatan@ujkz.bf</a></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="card mt-4">
+            <h2 class="h6 mb-2">Liste alphabétique rapide</h2>
+            <div id="teachersList" class="list-group"> <!-- La liste est générée automatiquement par js/personnel.js -->
+            </div>
+        </section>
+    </main>
+    <footer class="footer-ifoad mt-5">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Colonne 1 : IFOAD -->
+                <div class="col-md-4">
+                    <h5>IFOAD — UJKZ</h5>
+                    <p>
+                        Institut de Formation Ouverte à Distance<br>
+                        Université Joseph Ki-Zerbo
+                    </p>
+                    <p class="mb-1">
+                        <i class="bi bi-mortarboard"></i> Page : Enseignants
+                    </p>
+                </div>
+
+                <!-- Colonne 2 : Navigation utile -->
+                <div class="col-md-4">
+                    <h5>Navigation utile</h5>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Accueil</a></li>
+                        <li><a href="formations/licence.html">Licence</a></li>
+                        <li><a href="formations/master.html">Master</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3 : Infos -->
+                <div class="col-md-4">
+                    <h5>Informations</h5>
+                    <p class="mb-1">
+                        <i class="bi bi-calendar-event"></i>
+                        Date : <span id="dateFooter"></span>
+                    </p>
+
+                    <p class="mb-1">
+                        <i class="bi bi-people"></i>
+                        Corps enseignant officiel
+                    </p>
+
+                    <p class="mb-0">
+                        <i class="bi bi-envelope"></i>
+                        contact@ifoad-ujkz.bf
+                    </p>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center small">
+                © <span id="yearFooter"></span> IFOAD-UJKZ — Tous droits réservés
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/personnel.js"></script>
+</body>
+
+</html>

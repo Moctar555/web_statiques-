@@ -1,0 +1,250 @@
+/* ==================================================
+   STYLE POUR PAGE HISTORIQUE UJKZ - NAVBAR ULTRA COMPACTE
+   ================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===== VARIABLES ===== */
+:root {
+    --primary: #1A3A4F;
+    --primary-light: #2C4F64;
+    --secondary: #2C7A5A;
+    --accent: #E6B422;
+    --dark: #1E2B37;
+    --white: #FFFFFF;
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+    color: #2C3E50;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: white;
+    box-shadow: var(--shadow-md);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+}
+
+.logo-bar img {
+    height: 40px;
+    /* PLUS PETIT */
+    transition: transform 0.3s ease;
+}
+
+.logo-bar img:hover {
+    transform: scale(1.1);
+}
+
+.logo-bar .institution-title {
+    color: white;
+    font-weight: 500;
+    font-size: 0.85rem;
+    /* PLUS PETIT */
+    margin: 0 0.5rem;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 500px;
+}
+
+/* ===== NAVBAR ULTRA COMPACTE - TOUT SUR UNE LIGNE ===== */
+.navbar {
+    background: var(--primary-light) !important;
+    padding: 0 !important;
+    border-top: 2px solid var(--accent);
+}
+
+.navbar .container-fluid {
+    padding: 0 0.3rem !important;
+    /* TRÈS SERRÉ */
+    flex-wrap: nowrap !important;
+}
+
+.navbar-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 0.05rem !important;
+    /* ESPACE MINIMUM */
+}
+
+.nav-item {
+    white-space: nowrap;
+    flex-shrink: 0;
+    /* EMPÊCHE LE RÉTRÉCISSEMENT */
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 400 !important;
+    font-size: 0.7rem !important;
+    /* PLUS PETIT */
+    padding: 0.5rem 0.3rem !important;
+    /* PLUS SERRÉ */
+    text-transform: none;
+    transition: all 0.2s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white !important;
+    border-bottom-color: var(--accent);
+}
+
+/* Dropdown */
+.dropdown-menu {
+    background: var(--primary);
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    padding: 0.2rem;
+    min-width: 180px;
+    font-size: 0.7rem;
+}
+
+.dropdown-item {
+    color: white;
+    font-size: 0.7rem !important;
+    padding: 0.3rem 0.8rem !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item.active {
+    background: var(--secondary);
+}
+
+/* ===== RESTE DU STYLE (INCHANGÉ) ===== */
+.text-primary {
+    color: var(--primary) !important;
+}
+
+h2.text-primary {
+    font-size: 2rem;
+    border-left: 5px solid var(--accent);
+    padding-left: 1rem;
+}
+
+h3.text-primary {
+    font-size: 1.5rem;
+    color: var(--secondary) !important;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 0.5rem;
+}
+
+#ujkz {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 0.3rem 0 0.3rem 1.5rem;
+    position: relative;
+}
+
+ul li::before {
+    content: "•";
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 1.2rem;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* ===== FOOTER ===== */
+.footer-premium {
+    background: var(--dark);
+    color: white;
+    padding: 2rem 0 1rem;
+    border-top: 2px solid var(--accent);
+    margin-top: 2rem;
+}
+
+.footer-premium a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.footer-premium a:hover {
+    color: var(--accent) !important;
+    padding-left: 3px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1200px) {
+    .nav-link {
+        font-size: 0.65rem !important;
+        padding: 0.5rem 0.25rem !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .navbar .container-fluid {
+        flex-wrap: wrap !important;
+    }
+
+    .navbar-nav {
+        flex-direction: column !important;
+        width: 100%;
+    }
+
+    .nav-link {
+        font-size: 0.85rem !important;
+        padding: 0.5rem 0.8rem !important;
+    }
+
+    .logo-bar {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+
+    .logo-bar .institution-title {
+        font-size: 0.8rem;
+        white-space: normal;
+    }
+}
+
+@media (max-width: 768px) {
+    .logo-bar img {
+        height: 35px;
+    }
+
+    h2.text-primary {
+        font-size: 1.5rem;
+    }
+
+    h3.text-primary {
+        font-size: 1.2rem;
+    }
+}

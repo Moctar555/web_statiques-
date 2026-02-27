@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Programme M1 — IFOAD'-UJKZ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../../css/programme.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header with full navigation -->
+    <header>
+        <div class="logo-bar d-flex justify-content-between align-items-center p-2 bg-white">
+            <div class="logo-left"><a href="../index.html"><img src="../../images/logo_ujkz.png" alt="Logo UJKZ"
+                        height="56"></a></div>
+            <h4 class="m-0 text-center flex-grow-1">Institut de Formation Ouverte à Distance — Université Joseph
+                Ki-Zerbo</h4>
+            <div class="logo-right"><a href="../index.html"><img src="../../images/logo_ifoad.png" alt="Logo IFOAD"
+                        height="56"></a></div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" role="navigation" aria-label="Navigation principale">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Basculer la navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="historiqueDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Historique</a>
+                            <ul class="dropdown-menu" aria-labelledby="historiqueDropdown">
+                                <li><a class="dropdown-item" href="../historique/ujkz.html">UJKZ</a></li>
+                                <li><a class="dropdown-item" href="../historique/ifoad.html">IFOAD</a></li>
+                                <li><a class="dropdown-item" href="../historique/sia.html">Licence SIA</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="formationsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Formations</a>
+                            <ul class="dropdown-menu" aria-labelledby="formationsDropdown">
+                                <li><a class="dropdown-item" href="../formations/licence.html">Licence</a></li>
+                                <li><a class="dropdown-item" href="../formations/master.html">Master</a></li>
+                                <li><a class="dropdown-item" href="../formations/debouches.html">Débouchés</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="../partenaires.html">Partenaires</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../documentation.html">Documentation</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../etablissements.html">Établissements</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../traitement.html">Traitement</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="../admission.html">Admission</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" id="programmeDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Programme</a>
+                            <ul class="dropdown-menu" aria-labelledby="programmeDropdown">
+                                <li><a class="dropdown-item" href="l1.html">Licence 1</a></li>
+                                <li><a class="dropdown-item" href="l2.html">Licence 2</a></li>
+                                <li><a class="dropdown-item" href="l3.html">Licence 3</a></li>
+                                <li><a class="dropdown-item active" href="m1.html" target="_blank">Master 1</a></li>
+                                <li><a class="dropdown-item" href="m2.html" target="_blank">Master 2</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="personnelDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Personnel</a>
+                            <ul class="dropdown-menu" aria-labelledby="personnelDropdown">
+                                <li><a class="dropdown-item" href="../personnel/enseignants.html">Enseignants</a></li>
+                                <li><a class="dropdown-item" href="../personnel/atos.html">Personnel ATOS</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="../actualites.html">Actualités</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h1 class="h4 mb-0">Master 1</h1>
+                <p class="small text-muted mb-0">Tableaux semestriels des Unités d'Enseignement avec crédits ECTS et
+                    volumes horaires.</p>
+                <p class="small text-muted">Formation avancée en informatique et systèmes d'information appliqués.</p>
+            </div>
+            <div class="d-flex gap-2 align-items-center">
+                <input id="searchUE" class="form-control form-control-sm" placeholder="Rechercher UE, code ou mot-clé"
+                    style="min-width:220px">
+            </div>
+        </div>
+
+        <!-- Semestre S7 -->
+        <section class="card semester-card mb-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 mb-0">Semestre S7 — Programme détaillé</h3>
+                <div class="small-muted">Total : 24 crédits</div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-sm align-middle">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>UE</th>
+                            <th>Code UE</th>
+                            <th>EC</th>
+                            <th>Code EC</th>
+                            <th>Intitulé EC</th>
+                            <th>Crédits</th>
+                            <th>CM</th>
+                            <th>TD</th>
+                            <th>TP</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                        <!-- M1-S1-UE01 -->
+                        <tr class="table-danger">
+                            <td rowspan="3">UEM</td>
+                            <td rowspan="3" class="fw-bold">M1-S1-UE01</td>
+                            <td colspan="8" class="fw-bold">Méthodologie de la recherche — 6 crédits</td>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>1M1S1UE01</td>
+                            <td>Méthodes de recherche scientifique</td>
+                            <td>3</td>
+                            <td>20</td>
+                            <td>10</td>
+                            <td>—</td>
+                            <td>30</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>2M1S1UE01</td>
+                            <td>Rédaction scientifique et bibliographie</td>
+                            <td>3</td>
+                            <td>10</td>
+                            <td>5</td>
+                            <td>—</td>
+                            <td>15</td>
+                        </tr>
+
+                        <!-- M1-S1-UE02 -->
+                        <tr class="table-danger">
+                            <td rowspan="3">UEF</td>
+                            <td rowspan="3" class="fw-bold">M1-S1-UE02</td>
+                            <td colspan="8" class="fw-bold">Théorie des systèmes — 6 crédits</td>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>1M1S1UE02</td>
+                            <td>Analyse des systèmes dynamiques</td>
+                            <td>3</td>
+                            <td>20</td>
+                            <td>6</td>
+                            <td>6</td>
+                            <td>32</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>2M1S1UE02</td>
+                            <td>Modélisation systémique</td>
+                            <td>3</td>
+                            <td>10</td>
+                            <td>6</td>
+                            <td>6</td>
+                            <td>22</td>
+                        </tr>
+
+                        <!-- M1-S1-UE03 -->
+                        <tr class="table-danger">
+                            <td rowspan="3">UEF</td>
+                            <td rowspan="3" class="fw-bold">M1-S1-UE03</td>
+                            <td colspan="8" class="fw-bold">Traitement du signal — 6 crédits</td>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>1M1S1UE03</td>
+                            <td>Signaux numériques</td>
+                            <td>3</td>
+                            <td>20</td>
+                            <td>6</td>
+                            <td>6</td>
+                            <td>32</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>2M1S1UE03</td>
+                            <td>Analyse spectrale</td>
+                            <td>3</td>
+                            <td>10</td>
+                            <td>6</td>
+                            <td>6</td>
+                            <td>22</td>
+                        </tr>
+
+                        <!-- M1-S1-UE04 -->
+                        <tr class="table-danger">
+                            <td rowspan="2">UES</td>
+                            <td rowspan="2" class="fw-bold">M1-S1-UE04</td>
+                            <td colspan="8" class="fw-bold">Séminaire disciplinaire — 6 crédits</td>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>1M1S1UE04</td>
+                            <td>Séminaire de recherche et présentation scientifique</td>
+                            <td>6</td>
+                            <td>18</td>
+                            <td>12</td>
+                            <td>—</td>
+                            <td>30</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Semestre S8 -->
+        <section class="card semester-card mb-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 mb-0">Semestre S8 — Programme détaillé</h3>
+                <div class="small-muted">Total : 24 crédits</div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-sm align-middle">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>UE</th>
+                            <th>Code UE</th>
+                            <th>EC</th>
+                            <th>Code EC</th>
+                            <th>Intitulé EC</th>
+                            <th>Crédits</th>
+                            <th>CM</th>
+                            <th>TD</th>
+                            <th>TP</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                        <!-- M1-S2-UE01 -->
+                        <tr class="table-danger">
+                            <td rowspan="3">UEF</td>
+                            <td rowspan="3" class="fw-bold">M1-S2-UE01</td>
+                            <td colspan="8" class="fw-bold">Modélisation avancée — 6 crédits</td>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>1M1S2UE01</td>
+                            <td>Modèles mathématiques avancés</td>
+                            <td>3</td>
+                            <td>20</td>
+                            <td>10</td>
+                            <td>—</td>
+                            <td>30</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>2M1S2UE01</td>
+                            <td>Simulation numérique</td>
+                            <td>3</td>
+                            <td>10</td>
+                            <td>5</td>
+                            <td>—</td>
+                            <td>15</td>
+                        </tr>
+
+                        <!-- M1-S2-UE02 -->
+                        <tr class="table-danger">
+                            <td rowspan="4">UEP</td>
+                            <td rowspan="4" class="fw-bold">M1-S2-UE02</td>
+                            <td colspan="8" class="fw-bold">Projet de recherche I — 12 crédits</td>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>1M1S2UE02</td>
+                            <td>Définition du projet de recherche</td>
+                            <td>3</td>
+                            <td>10</td>
+                            <td>10</td>
+                            <td>—</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>2M1S2UE02</td>
+                            <td>Revue de littérature</td>
+                            <td>3</td>
+                            <td>5</td>
+                            <td>5</td>
+                            <td>—</td>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>3M1S2UE02</td>
+                            <td>Expérimentation et analyse</td>
+                            <td>6</td>
+                            <td>5</td>
+                            <td>5</td>
+                            <td>40</td>
+                            <td>50</td>
+                        </tr>
+
+                        <!-- M1-S2-UE03 -->
+                        <tr class="table-danger">
+                            <td rowspan="4">UEO</td>
+                            <td rowspan="4" class="fw-bold">M1-S2-UE03</td>
+                            <td colspan="8" class="fw-bold">Options spécialisées — 6 crédits</td>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>1M1S2UE03</td>
+                            <td>Option A: Intelligence artificielle avancée</td>
+                            <td>3</td>
+                            <td>20</td>
+                            <td>6</td>
+                            <td>6</td>
+                            <td>32</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>2M1S2UE03</td>
+                            <td>Option B: Cybersécurité et réseaux</td>
+                            <td>3</td>
+                            <td>20</td>
+                            <td>6</td>
+                            <td>6</td>
+                            <td>32</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>3M1S2UE03</td>
+                            <td>Option C: Data Science et Big Data</td>
+                            <td>3</td>
+                            <td>20</td>
+                            <td>6</td>
+                            <td>6</td>
+                            <td>32</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="card-footer bg-light small">
+                <p class="mb-1"><strong>Note :</strong> Pour l'UE "Options spécialisées" (M1-S2-UE03), l'étudiant doit
+                    choisir une seule option parmi les trois proposées.</p>
+                <p class="mb-0">Les projets de recherche sont supervisés par un enseignant-chercheur et font l'objet
+                    d'un rapport écrit et d'une soutenance.</p>
+            </div>
+        </section>
+
+        <!-- Information sur les types d'UE -->
+        <div class="alert alert-info mt-4">
+            <h6 class="alert-heading mb-2">Légende des types d'Unités d'Enseignement (UE)</h6>
+            <div class="row small">
+                <div class="col-md-3">
+                    <span class="badge bg-danger me-2">UEF</span> <strong>UE Fondamentale</strong> : Enseignements de
+                    base de la spécialité
+                </div>
+                <div class="col-md-3">
+                    <span class="badge bg-secondary me-2">UEM</span> <strong>UE Méthodologique</strong> : Méthodes et
+                    outils de recherche
+                </div>
+                <div class="col-md-3">
+                    <span class="badge bg-warning me-2">UES</span> <strong>UE de Séminaire</strong> : Séminaires et
+                    présentations
+                </div>
+                <div class="col-md-3">
+                    <span class="badge bg-success me-2">UEP</span> <strong>UE de Projet</strong> : Projets de recherche
+                    appliquée
+                </div>
+                <div class="col-md-3 mt-2">
+                    <span class="badge bg-primary me-2">UEO</span> <strong>UE Optionnelle</strong> : Options de
+                    spécialisation
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="row">
+                <!-- Colonne 1 : Institution -->
+                <div class="col-lg-4 col-md-6 footer-column">
+                    <div class="footer-logo">
+                        <div class="footer-logo-container">
+                            <img src="../../images/logo_ujkz.png" alt="Logo UJKZ" class="footer-logo-img">
+                            <img src="../../images/logo_ifoad.png" alt="Logo IFOAD" class="footer-logo-img">
+                        </div>
+                        <h5>IFOAD' - Université Joseph Ki-Zerbo</h5>
+                        <p>Institut de Formation Ouverte à Distance<br>Excellence en enseignement à distance depuis 2010
+                        </p>
+                    </div>
+
+                    <div class="social-links">
+                        <span>Suivez-nous :</span>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne 2 : Liens rapides -->
+                <div class="col-lg-2 col-md-6 footer-column">
+                    <h6>Navigation</h6>
+                    <ul class="footer-links">
+                        <li><a href="../index.html"><i class="bi bi-house-door"></i>Accueil</a></li>
+                        <li><a href="../formations/licence.html"><i class="bi bi-book"></i>Formations</a></li>
+                        <li><a href="../admission.html"><i class="bi bi-pencil-square"></i>Admission</a></li>
+                        <li><a href="l1.html"><i class="bi bi-calendar3"></i>Programmes</a></li>
+                        <li><a href="../actualites.html"><i class="bi bi-newspaper"></i>Actualités</a></li>
+                        <li><a href="../contact.html"><i class="bi bi-envelope"></i>Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3 : Services -->
+                <div class="col-lg-2 col-md-6 footer-column">
+                    <h6>Services</h6>
+                    <ul class="footer-links">
+                        <li><a href="../documentation.html"><i class="bi bi-files"></i>Documentation</a></li>
+                        <li><a href="../traitement.html"><i class="bi bi-gear"></i>Traitement</a></li>
+                        <li><a href="../etablissements.html"><i class="bi bi-building"></i>Établissements</a></li>
+                        <li><a href="../partenaires.html"><i class="bi bi-handshake"></i>Partenaires</a></li>
+                        <li><a href="../personnel/enseignants.html"><i class="bi bi-people"></i>Personnel</a></li>
+                        <li><a href="../historique/ifoad.html"><i class="bi bi-clock-history"></i>Historique</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 4 : Contact -->
+                <div class="col-lg-4 col-md-6 footer-column">
+                    <h6>Contact & Infos</h6>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="bi bi-geo-alt"></i>
+                            <div class="contact-details">
+                                <span>Adresse</span>
+                                <span>Université Joseph Ki-Zerbo<br>03 BP 7021 Ouagadougou 03<br>Burkina Faso</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="bi bi-telephone"></i>
+                            <div class="contact-details">
+                                <span>Téléphone</span>
+                                <span>+226 25 00 00 00</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="bi bi-envelope"></i>
+                            <div class="contact-details">
+                                <span>Email</span>
+                                <a href="mailto:contact@ifoad-ujkz.bf">contact@ifoad-ujkz.bf</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="bi bi-clock"></i>
+                            <div class="contact-details">
+                                <span>Date actuelle</span>
+                                <span id="current-date"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="newsletter">
+                        <h6>Newsletter</h6>
+                        <p>Inscrivez-vous pour recevoir les dernières actualités</p>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Votre email"
+                                aria-label="Email newsletter">
+                            <button class="btn btn-primary" type="button">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ligne de séparation -->
+        <hr class="footer-divider">
+
+        <!-- Copyright et liens légaux -->
+        <div class="container footer-bottom">
+            <div class="copyright">
+                © <span id="current-year"></span> IFOAD' - Université Joseph Ki-Zerbo. Tous droits réservés.
+            </div>
+            <ul class="legal-links">
+                <li><a href="#">Mentions légales</a></li>
+                <li class="separator">•</li>
+                <li><a href="#">Politique de confidentialité</a></li>
+                <li class="separator">•</li>
+                <li><a href="#">Plan du site</a></li>
+                <li class="separator">•</li>
+                <li><a href="#">Accessibilité</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/programme.js"></script>
+</body>
+
+</html>
